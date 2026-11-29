@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-11-28T17:37:00.215764+00:00",
+  "last_updated": "2026-11-29T17:56:03.469191+00:00",
   "races": [
     {
       "round": 1,
@@ -2027,7 +2027,7 @@
       "race_date_utc": "2026-11-29T16:00:00Z",
       "qualifying_date_utc": "2026-11-28T18:00:00Z",
       "sprint_date_utc": null,
-      "status": "scheduled",
+      "status": "completed",
       "winner": null,
       "winner_constructor": null,
       "verstappen_finish": null,
