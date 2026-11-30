@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-11-29T17:56:03.310914+00:00",
+  "last_updated": "2026-11-30T22:40:33.811533+00:00",
   "games": [
     {
       "id": "401873271",
@@ -16,7 +16,7 @@
       "away_score": 33,
       "venue": "Tom Benson Hall of Fame Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
+      "home_record": "3-9",
       "away_record": "5-5"
     },
     {
@@ -33,7 +33,7 @@
       "away_score": 14,
       "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "8-3"
     },
     {
@@ -67,8 +67,8 @@
       "away_score": 13,
       "venue": "Gillette Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
-      "away_record": "3-8"
+      "home_record": "6-5",
+      "away_record": "3-9"
     },
     {
       "id": "401873640",
@@ -84,8 +84,8 @@
       "away_score": 27,
       "venue": "Allegiant Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
-      "away_record": "3-8"
+      "home_record": "5-7",
+      "away_record": "3-9"
     },
     {
       "id": "401873274",
@@ -101,8 +101,8 @@
       "away_score": 27,
       "venue": "Reliant Stadium",
       "is_favorite": false,
-      "home_record": "4-6",
-      "away_record": "1-9"
+      "home_record": "5-6",
+      "away_record": "1-10"
     },
     {
       "id": "401874392",
@@ -118,8 +118,8 @@
       "away_score": 19,
       "venue": "Levi's Stadium",
       "is_favorite": false,
-      "home_record": "9-1",
-      "away_record": "1-9"
+      "home_record": "10-1",
+      "away_record": "1-10"
     },
     {
       "id": "401873278",
@@ -135,7 +135,7 @@
       "away_score": 27,
       "venue": "Mercedes-Benz Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "8-3"
     },
     {
@@ -152,7 +152,7 @@
       "away_score": 24,
       "venue": "MetLife Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
+      "home_record": "4-8",
       "away_record": "3-7"
     },
     {
@@ -169,8 +169,8 @@
       "away_score": 7,
       "venue": "Northwest Stadium",
       "is_favorite": false,
-      "home_record": "4-5-1",
-      "away_record": "1-9"
+      "home_record": "5-5-1",
+      "away_record": "1-10"
     },
     {
       "id": "401873282",
@@ -204,7 +204,7 @@
       "venue": "Soldier Field",
       "is_favorite": false,
       "home_record": "9-2",
-      "away_record": "6-4"
+      "away_record": "6-5"
     },
     {
       "id": "401873280",
@@ -220,8 +220,8 @@
       "away_score": 13,
       "venue": "MetLife Stadium",
       "is_favorite": false,
-      "home_record": "6-3-1",
-      "away_record": "7-3"
+      "home_record": "7-3-1",
+      "away_record": "8-3"
     },
     {
       "id": "401873283",
@@ -254,8 +254,8 @@
       "away_score": 24,
       "venue": "Caesars Superdome",
       "is_favorite": false,
-      "home_record": "3-7",
-      "away_record": "7-3"
+      "home_record": "3-8",
+      "away_record": "8-3"
     },
     {
       "id": "401873284",
@@ -271,7 +271,7 @@
       "away_score": 7,
       "venue": "M&T Bank Stadium",
       "is_favorite": true,
-      "home_record": "4-7",
+      "home_record": "4-8",
       "away_record": "4-7"
     },
     {
@@ -288,7 +288,7 @@
       "away_score": 17,
       "venue": "Lumen Field",
       "is_favorite": false,
-      "home_record": "6-4",
+      "home_record": "6-5",
       "away_record": "5-7"
     },
     {
@@ -305,8 +305,8 @@
       "away_score": 22,
       "venue": "Reliant Stadium",
       "is_favorite": false,
-      "home_record": "4-6",
-      "away_record": "4-7"
+      "home_record": "5-6",
+      "away_record": "5-7"
     },
     {
       "id": "401873285",
@@ -322,8 +322,8 @@
       "away_score": 41,
       "venue": "SoFi Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "9-1"
+      "home_record": "1-10",
+      "away_record": "10-1"
     },
     {
       "id": "401873288",
@@ -340,7 +340,7 @@
       "venue": "Acrisure Stadium",
       "is_favorite": false,
       "home_record": "7-4",
-      "away_record": "3-8"
+      "away_record": "4-8"
     },
     {
       "id": "401873287",
@@ -356,7 +356,7 @@
       "away_score": 34,
       "venue": "EverBank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "5-5"
     },
     {
@@ -391,7 +391,7 @@
       "venue": "Ford Field",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "4-5-1"
+      "away_record": "5-5-1"
     },
     {
       "id": "401873294",
@@ -407,7 +407,7 @@
       "away_score": 31,
       "venue": "Huntington Bank Field",
       "is_favorite": false,
-      "home_record": "6-4",
+      "home_record": "6-5",
       "away_record": "10-1"
     },
     {
@@ -424,8 +424,8 @@
       "away_score": 34,
       "venue": "Lucas Oil Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "3-7"
+      "home_record": "3-9",
+      "away_record": "3-8"
     },
     {
       "id": "401873291",
@@ -441,8 +441,8 @@
       "away_score": 13,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
-      "away_record": "4-7"
+      "home_record": "8-3",
+      "away_record": "4-8"
     },
     {
       "id": "401873290",
@@ -459,7 +459,7 @@
       "venue": "SoFi Stadium",
       "is_favorite": false,
       "home_record": "7-4",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401873292",
@@ -475,8 +475,8 @@
       "away_score": 26,
       "venue": "Hard Rock Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "6-3-1"
+      "home_record": "1-10",
+      "away_record": "7-3-1"
     },
     {
       "id": "401873289",
@@ -492,7 +492,7 @@
       "away_score": 9,
       "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "9-2"
     },
     {
@@ -509,7 +509,7 @@
       "away_score": 21,
       "venue": "Gillette Stadium",
       "is_favorite": true,
-      "home_record": "5-5",
+      "home_record": "6-5",
       "away_record": "4-7"
     },
     {
@@ -543,7 +543,7 @@
       "away_score": 34,
       "venue": "State Farm Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
+      "home_record": "3-9",
       "away_record": "5-7"
     },
     {
@@ -560,8 +560,8 @@
       "away_score": 16,
       "venue": "Nissan Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "6-4"
+      "home_record": "1-10",
+      "away_record": "6-5"
     },
     {
       "id": "401873298",
@@ -594,8 +594,8 @@
       "away_score": 13,
       "venue": "Huntington Bank Field",
       "is_favorite": false,
-      "home_record": "6-4",
-      "away_record": "5-5"
+      "home_record": "6-5",
+      "away_record": "6-5"
     },
     {
       "id": "401873641",
@@ -611,8 +611,8 @@
       "away_score": 18,
       "venue": "Allegiant Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
-      "away_record": "9-1"
+      "home_record": "5-7",
+      "away_record": "10-1"
     },
     {
       "id": "401873300",
@@ -628,7 +628,7 @@
       "away_score": 20,
       "venue": "SoFi Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
+      "home_record": "1-10",
       "away_record": "7-4"
     },
     {
@@ -645,8 +645,8 @@
       "away_score": 3,
       "venue": "M&T Bank Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
-      "away_record": "4-5-1"
+      "home_record": "4-8",
+      "away_record": "5-5-1"
     },
     {
       "id": "401873304",
@@ -662,8 +662,8 @@
       "away_score": 17,
       "venue": "Hard Rock Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "3-7"
+      "home_record": "1-10",
+      "away_record": "3-8"
     },
     {
       "id": "401873307",
@@ -680,7 +680,7 @@
       "venue": "Bank of America Stadium",
       "is_favorite": false,
       "home_record": "5-5",
-      "away_record": "4-6"
+      "away_record": "5-6"
     },
     {
       "id": "401873303",
@@ -696,8 +696,8 @@
       "away_score": 23,
       "venue": "MetLife Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "6-3-1"
+      "home_record": "4-8",
+      "away_record": "7-3-1"
     },
     {
       "id": "401873306",
@@ -713,7 +713,7 @@
       "away_score": 0,
       "venue": "EverBank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "3-7"
     },
     {
@@ -731,7 +731,7 @@
       "venue": "AT&T Stadium",
       "is_favorite": false,
       "home_record": "5-7",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401874102",
@@ -748,7 +748,7 @@
       "venue": "Lambeau Field",
       "is_favorite": false,
       "home_record": "6-5",
-      "away_record": "3-8"
+      "away_record": "3-9"
     },
     {
       "id": "401873305",
@@ -765,7 +765,7 @@
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "6-4"
+      "away_record": "6-5"
     },
     {
       "id": "401873301",
@@ -782,7 +782,7 @@
       "venue": "Lincoln Financial Field",
       "is_favorite": true,
       "home_record": "4-7",
-      "away_record": "7-3"
+      "away_record": "8-3"
     },
     {
       "id": "401873614",
@@ -799,7 +799,7 @@
       "venue": "Empower Field at Mile High",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "7-3"
+      "away_record": "8-3"
     },
     {
       "id": "401873308",
@@ -815,7 +815,7 @@
       "away_score": 25,
       "venue": "Lucas Oil Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
+      "home_record": "3-9",
       "away_record": "8-3"
     },
     {
@@ -832,7 +832,7 @@
       "away_score": 24,
       "venue": "Nissan Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
+      "home_record": "1-10",
       "away_record": "9-2"
     },
     {
@@ -3607,174 +3607,21 @@
       "away_record": "7-2"
     },
     {
-      "id": "401873087",
+      "id": "401873094",
       "week": 12,
       "season_type": "regular",
-      "date_utc": "2026-11-29T18:00Z",
+      "date_utc": "2026-12-01T01:15Z",
       "status": "scheduled",
-      "home_team": "Cincinnati Bengals",
-      "home_abbr": "CIN",
-      "away_team": "New Orleans Saints",
-      "away_abbr": "NO",
+      "home_team": "Tampa Bay Buccaneers",
+      "home_abbr": "TB",
+      "away_team": "Carolina Panthers",
+      "away_abbr": "CAR",
       "home_score": null,
       "away_score": null,
-      "venue": "Paycor Stadium",
+      "venue": "Raymond James Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
-      "away_record": "3-7"
-    },
-    {
-      "id": "401873088",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-29T18:00Z",
-      "status": "scheduled",
-      "home_team": "Indianapolis Colts",
-      "home_abbr": "IND",
-      "away_team": "New York Giants",
-      "away_abbr": "NYG",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Lucas Oil Stadium",
-      "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "6-3-1"
-    },
-    {
-      "id": "401873089",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-29T18:00Z",
-      "status": "scheduled",
-      "home_team": "Miami Dolphins",
-      "home_abbr": "MIA",
-      "away_team": "New York Jets",
-      "away_abbr": "NYJ",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Hard Rock Stadium",
-      "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "3-8"
-    },
-    {
-      "id": "401873084",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-29T18:00Z",
-      "status": "scheduled",
-      "home_team": "Minnesota Vikings",
-      "home_abbr": "MIN",
-      "away_team": "Atlanta Falcons",
-      "away_abbr": "ATL",
-      "home_score": null,
-      "away_score": null,
-      "venue": "U.S. Bank Stadium",
-      "is_favorite": false,
-      "home_record": "7-3",
-      "away_record": "3-7"
-    },
-    {
-      "id": "401873090",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-29T18:00Z",
-      "status": "scheduled",
-      "home_team": "Jacksonville Jaguars",
-      "home_abbr": "JAX",
-      "away_team": "Tennessee Titans",
-      "away_abbr": "TEN",
-      "home_score": null,
-      "away_score": null,
-      "venue": "EverBank Stadium",
-      "is_favorite": false,
-      "home_record": "7-3",
-      "away_record": "1-9"
-    },
-    {
-      "id": "401873085",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-29T18:00Z",
-      "status": "scheduled",
-      "home_team": "Houston Texans",
-      "home_abbr": "HOU",
-      "away_team": "Baltimore Ravens",
-      "away_abbr": "BAL",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Reliant Stadium",
-      "is_favorite": false,
-      "home_record": "4-6",
-      "away_record": "4-7"
-    },
-    {
-      "id": "401873093",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-29T21:05Z",
-      "status": "scheduled",
-      "home_team": "Los Angeles Chargers",
-      "home_abbr": "LAC",
-      "away_team": "New England Patriots",
-      "away_abbr": "NE",
-      "home_score": null,
-      "away_score": null,
-      "venue": "SoFi Stadium",
-      "is_favorite": false,
-      "home_record": "1-9",
+      "home_record": "3-7",
       "away_record": "5-5"
-    },
-    {
-      "id": "401873092",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-29T21:25Z",
-      "status": "scheduled",
-      "home_team": "Arizona Cardinals",
-      "home_abbr": "ARI",
-      "away_team": "Washington Commanders",
-      "away_abbr": "WSH",
-      "home_score": null,
-      "away_score": null,
-      "venue": "State Farm Stadium",
-      "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "4-5-1"
-    },
-    {
-      "id": "401873091",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-29T21:25Z",
-      "status": "scheduled",
-      "home_team": "San Francisco 49ers",
-      "home_abbr": "SF",
-      "away_team": "Seattle Seahawks",
-      "away_abbr": "SEA",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Levi's Stadium",
-      "is_favorite": false,
-      "home_record": "9-1",
-      "away_record": "6-4"
-    },
-    {
-      "id": "401873086",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-11-30T01:20Z",
-      "status": "scheduled",
-      "home_team": "Cleveland Browns",
-      "home_abbr": "CLE",
-      "away_team": "Las Vegas Raiders",
-      "away_abbr": "LV",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Huntington Bank Field",
-      "is_favorite": false,
-      "home_record": "6-4",
-      "away_record": "4-7"
     },
     {
       "id": "401873079",
@@ -3862,21 +3709,174 @@
       "away_record": "8-2"
     },
     {
-      "id": "401873094",
+      "id": "401873087",
       "week": 12,
       "season_type": "regular",
-      "date_utc": "2026-12-01T01:15Z",
-      "status": "scheduled",
-      "home_team": "Tampa Bay Buccaneers",
-      "home_abbr": "TB",
-      "away_team": "Carolina Panthers",
-      "away_abbr": "CAR",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Raymond James Stadium",
+      "date_utc": "2026-11-29T18:00Z",
+      "status": "final",
+      "home_team": "Cincinnati Bengals",
+      "home_abbr": "CIN",
+      "away_team": "New Orleans Saints",
+      "away_abbr": "NO",
+      "home_score": 19,
+      "away_score": 9,
+      "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "7-3",
+      "away_record": "3-7"
+    },
+    {
+      "id": "401873088",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-29T18:00Z",
+      "status": "final",
+      "home_team": "Indianapolis Colts",
+      "home_abbr": "IND",
+      "away_team": "New York Giants",
+      "away_abbr": "NYG",
+      "home_score": 30,
+      "away_score": 34,
+      "venue": "Lucas Oil Stadium",
+      "is_favorite": false,
+      "home_record": "3-8",
+      "away_record": "6-3-1"
+    },
+    {
+      "id": "401873089",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-29T18:00Z",
+      "status": "final",
+      "home_team": "Miami Dolphins",
+      "home_abbr": "MIA",
+      "away_team": "New York Jets",
+      "away_abbr": "NYJ",
+      "home_score": 12,
+      "away_score": 23,
+      "venue": "Hard Rock Stadium",
+      "is_favorite": false,
+      "home_record": "1-9",
+      "away_record": "3-8"
+    },
+    {
+      "id": "401873084",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-29T18:00Z",
+      "status": "final",
+      "home_team": "Minnesota Vikings",
+      "home_abbr": "MIN",
+      "away_team": "Atlanta Falcons",
+      "away_abbr": "ATL",
+      "home_score": 28,
+      "away_score": 14,
+      "venue": "U.S. Bank Stadium",
+      "is_favorite": false,
+      "home_record": "7-3",
+      "away_record": "3-7"
+    },
+    {
+      "id": "401873090",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-29T18:00Z",
+      "status": "final",
+      "home_team": "Jacksonville Jaguars",
+      "home_abbr": "JAX",
+      "away_team": "Tennessee Titans",
+      "away_abbr": "TEN",
+      "home_score": 37,
+      "away_score": 20,
+      "venue": "EverBank Stadium",
+      "is_favorite": false,
+      "home_record": "7-3",
+      "away_record": "1-9"
+    },
+    {
+      "id": "401873085",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-29T18:00Z",
+      "status": "final",
+      "home_team": "Houston Texans",
+      "home_abbr": "HOU",
+      "away_team": "Baltimore Ravens",
+      "away_abbr": "BAL",
+      "home_score": 26,
+      "away_score": 23,
+      "venue": "Reliant Stadium",
+      "is_favorite": false,
+      "home_record": "4-6",
+      "away_record": "4-7"
+    },
+    {
+      "id": "401873093",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-29T21:05Z",
+      "status": "final",
+      "home_team": "Los Angeles Chargers",
+      "home_abbr": "LAC",
+      "away_team": "New England Patriots",
+      "away_abbr": "NE",
+      "home_score": 10,
+      "away_score": 35,
+      "venue": "SoFi Stadium",
+      "is_favorite": false,
+      "home_record": "1-9",
       "away_record": "5-5"
+    },
+    {
+      "id": "401873092",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-29T21:25Z",
+      "status": "final",
+      "home_team": "Arizona Cardinals",
+      "home_abbr": "ARI",
+      "away_team": "Washington Commanders",
+      "away_abbr": "WSH",
+      "home_score": 17,
+      "away_score": 27,
+      "venue": "State Farm Stadium",
+      "is_favorite": false,
+      "home_record": "3-8",
+      "away_record": "4-5-1"
+    },
+    {
+      "id": "401873091",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-29T21:25Z",
+      "status": "final",
+      "home_team": "San Francisco 49ers",
+      "home_abbr": "SF",
+      "away_team": "Seattle Seahawks",
+      "away_abbr": "SEA",
+      "home_score": 20,
+      "away_score": 17,
+      "venue": "Levi's Stadium",
+      "is_favorite": false,
+      "home_record": "9-1",
+      "away_record": "6-4"
+    },
+    {
+      "id": "401873086",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-11-30T01:20Z",
+      "status": "final",
+      "home_team": "Cleveland Browns",
+      "home_abbr": "CLE",
+      "away_team": "Las Vegas Raiders",
+      "away_abbr": "LV",
+      "home_score": 13,
+      "away_score": 16,
+      "venue": "Huntington Bank Field",
+      "is_favorite": false,
+      "home_record": "6-4",
+      "away_record": "4-7"
     },
     {
       "id": "401873096",
@@ -3909,7 +3909,7 @@
       "away_score": null,
       "venue": "Mercedes-Benz Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "8-3"
     },
     {
@@ -3927,7 +3927,7 @@
       "venue": "Soldier Field",
       "is_favorite": false,
       "home_record": "9-2",
-      "away_record": "7-3"
+      "away_record": "8-3"
     },
     {
       "id": "401873097",
@@ -3943,8 +3943,8 @@
       "away_score": null,
       "venue": "Huntington Bank Field",
       "is_favorite": false,
-      "home_record": "6-4",
-      "away_record": "7-3"
+      "home_record": "6-5",
+      "away_record": "8-3"
     },
     {
       "id": "401873102",
@@ -3960,8 +3960,8 @@
       "away_score": null,
       "venue": "Nissan Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "4-5-1"
+      "home_record": "1-10",
+      "away_record": "5-5-1"
     },
     {
       "id": "401873099",
@@ -3977,7 +3977,7 @@
       "away_score": null,
       "venue": "Caesars Superdome",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "6-5"
     },
     {
@@ -3994,8 +3994,8 @@
       "away_score": null,
       "venue": "MetLife Stadium",
       "is_favorite": false,
-      "home_record": "6-3-1",
-      "away_record": "9-1"
+      "home_record": "7-3-1",
+      "away_record": "10-1"
     },
     {
       "id": "401873101",
@@ -4012,7 +4012,7 @@
       "venue": "Raymond James Stadium",
       "is_favorite": false,
       "home_record": "3-7",
-      "away_record": "1-9"
+      "away_record": "1-10"
     },
     {
       "id": "401873103",
@@ -4029,7 +4029,7 @@
       "venue": "Empower Field at Mile High",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "1-9"
+      "away_record": "1-10"
     },
     {
       "id": "401873104",
@@ -4045,7 +4045,7 @@
       "away_score": null,
       "venue": "State Farm Stadium",
       "is_favorite": true,
-      "home_record": "3-8",
+      "home_record": "3-9",
       "away_record": "4-7"
     },
     {
@@ -4062,7 +4062,7 @@
       "away_score": null,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "5-5"
     },
     {
@@ -4079,7 +4079,7 @@
       "away_score": null,
       "venue": "Gillette Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
+      "home_record": "6-5",
       "away_record": "10-1"
     },
     {
@@ -4097,7 +4097,7 @@
       "venue": "Acrisure Stadium",
       "is_favorite": false,
       "home_record": "7-4",
-      "away_record": "4-6"
+      "away_record": "5-6"
     },
     {
       "id": "401873108",
@@ -4113,7 +4113,7 @@
       "away_score": null,
       "venue": "Lumen Field",
       "is_favorite": false,
-      "home_record": "6-4",
+      "home_record": "6-5",
       "away_record": "5-7"
     },
     {
@@ -4130,8 +4130,8 @@
       "away_score": null,
       "venue": "Gillette Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
-      "away_record": "7-3"
+      "home_record": "6-5",
+      "away_record": "8-3"
     },
     {
       "id": "401873110",
@@ -4147,8 +4147,8 @@
       "away_score": null,
       "venue": "Huntington Bank Field",
       "is_favorite": false,
-      "home_record": "6-4",
-      "away_record": "3-7"
+      "home_record": "6-5",
+      "away_record": "3-8"
     },
     {
       "id": "401873117",
@@ -4165,7 +4165,7 @@
       "venue": "Ford Field",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "1-9"
+      "away_record": "1-10"
     },
     {
       "id": "401873111",
@@ -4181,7 +4181,7 @@
       "away_score": null,
       "venue": "Hard Rock Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
+      "home_record": "1-10",
       "away_record": "9-2"
     },
     {
@@ -4198,7 +4198,7 @@
       "away_score": null,
       "venue": "MetLife Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
+      "home_record": "4-8",
       "away_record": "8-3"
     },
     {
@@ -4216,7 +4216,7 @@
       "venue": "Lincoln Financial Field",
       "is_favorite": true,
       "home_record": "4-7",
-      "away_record": "3-8"
+      "away_record": "3-9"
     },
     {
       "id": "401873113",
@@ -4232,8 +4232,8 @@
       "away_score": null,
       "venue": "Northwest Stadium",
       "is_favorite": false,
-      "home_record": "4-5-1",
-      "away_record": "4-6"
+      "home_record": "5-5-1",
+      "away_record": "5-6"
     },
     {
       "id": "401873115",
@@ -4250,7 +4250,7 @@
       "venue": "Bank of America Stadium",
       "is_favorite": false,
       "home_record": "5-5",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401873116",
@@ -4266,7 +4266,7 @@
       "away_score": null,
       "venue": "M&T Bank Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
+      "home_record": "4-8",
       "away_record": "3-7"
     },
     {
@@ -4283,8 +4283,8 @@
       "away_score": null,
       "venue": "Allegiant Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
-      "away_record": "1-9"
+      "home_record": "5-7",
+      "away_record": "1-10"
     },
     {
       "id": "401873119",
@@ -4300,7 +4300,7 @@
       "away_score": null,
       "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "8-3"
     },
     {
@@ -4317,7 +4317,7 @@
       "away_score": null,
       "venue": "Levi's Stadium",
       "is_favorite": false,
-      "home_record": "9-1",
+      "home_record": "10-1",
       "away_record": "7-4"
     },
     {
@@ -4334,8 +4334,8 @@
       "away_score": null,
       "venue": "Lumen Field",
       "is_favorite": false,
-      "home_record": "6-4",
-      "away_record": "6-3-1"
+      "home_record": "6-5",
+      "away_record": "7-3-1"
     },
     {
       "id": "401873122",
@@ -4368,7 +4368,7 @@
       "away_score": null,
       "venue": "EverBank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "7-4"
     },
     {
@@ -4385,8 +4385,8 @@
       "away_score": null,
       "venue": "SoFi Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "9-1"
+      "home_record": "1-10",
+      "away_record": "10-1"
     },
     {
       "id": "401873125",
@@ -4403,7 +4403,7 @@
       "venue": "Lincoln Financial Field",
       "is_favorite": true,
       "home_record": "4-7",
-      "away_record": "6-4"
+      "away_record": "6-5"
     },
     {
       "id": "401873126",
@@ -4437,7 +4437,7 @@
       "venue": "Lambeau Field",
       "is_favorite": false,
       "home_record": "6-5",
-      "away_record": "1-9"
+      "away_record": "1-10"
     },
     {
       "id": "401873131",
@@ -4453,8 +4453,8 @@
       "away_score": null,
       "venue": "Nissan Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "3-8"
+      "home_record": "1-10",
+      "away_record": "3-9"
     },
     {
       "id": "401873130",
@@ -4470,8 +4470,8 @@
       "away_score": null,
       "venue": "MetLife Stadium",
       "is_favorite": false,
-      "home_record": "6-3-1",
-      "away_record": "6-4"
+      "home_record": "7-3-1",
+      "away_record": "6-5"
     },
     {
       "id": "401873128",
@@ -4488,7 +4488,7 @@
       "venue": "Acrisure Stadium",
       "is_favorite": false,
       "home_record": "7-4",
-      "away_record": "4-7"
+      "away_record": "4-8"
     },
     {
       "id": "401873134",
@@ -4505,7 +4505,7 @@
       "venue": "Raymond James Stadium",
       "is_favorite": false,
       "home_record": "3-7",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401873127",
@@ -4521,8 +4521,8 @@
       "away_score": null,
       "venue": "Northwest Stadium",
       "is_favorite": false,
-      "home_record": "4-5-1",
-      "away_record": "3-7"
+      "home_record": "5-5-1",
+      "away_record": "3-8"
     },
     {
       "id": "401873129",
@@ -4539,7 +4539,7 @@
       "venue": "Bank of America Stadium",
       "is_favorite": false,
       "home_record": "5-5",
-      "away_record": "7-3"
+      "away_record": "8-3"
     },
     {
       "id": "401873132",
@@ -4555,8 +4555,8 @@
       "away_score": null,
       "venue": "Reliant Stadium",
       "is_favorite": false,
-      "home_record": "4-6",
-      "away_record": "7-3"
+      "home_record": "5-6",
+      "away_record": "8-3"
     },
     {
       "id": "401873135",
@@ -4572,8 +4572,8 @@
       "away_score": null,
       "venue": "State Farm Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "3-8"
+      "home_record": "3-9",
+      "away_record": "4-8"
     },
     {
       "id": "401873137",
@@ -4589,7 +4589,7 @@
       "away_score": null,
       "venue": "Allegiant Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
+      "home_record": "5-7",
       "away_record": "8-3"
     },
     {
@@ -4623,7 +4623,7 @@
       "away_score": null,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "8-3"
     },
     {
@@ -4641,7 +4641,7 @@
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "5-5"
+      "away_record": "6-5"
     },
     {
       "id": "401873140",
@@ -4658,7 +4658,7 @@
       "venue": "Lincoln Financial Field",
       "is_favorite": true,
       "home_record": "4-7",
-      "away_record": "4-6"
+      "away_record": "5-6"
     },
     {
       "id": "401873141",
@@ -4708,7 +4708,7 @@
       "away_score": null,
       "venue": "Lumen Field",
       "is_favorite": false,
-      "home_record": "6-4",
+      "home_record": "6-5",
       "away_record": "7-4"
     },
     {
@@ -4725,7 +4725,7 @@
       "away_score": null,
       "venue": "Mercedes-Benz Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "3-7"
     },
     {
@@ -4742,8 +4742,8 @@
       "away_score": null,
       "venue": "Lucas Oil Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "7-3"
+      "home_record": "3-9",
+      "away_record": "8-3"
     },
     {
       "id": "401873147",
@@ -4759,8 +4759,8 @@
       "away_score": null,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
-      "away_record": "4-5-1"
+      "home_record": "8-3",
+      "away_record": "5-5-1"
     },
     {
       "id": "401873144",
@@ -4793,8 +4793,8 @@
       "away_score": null,
       "venue": "Hard Rock Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
-      "away_record": "1-9"
+      "home_record": "1-10",
+      "away_record": "1-10"
     },
     {
       "id": "401873148",
@@ -4810,8 +4810,8 @@
       "away_score": null,
       "venue": "Caesars Superdome",
       "is_favorite": false,
-      "home_record": "3-7",
-      "away_record": "3-8"
+      "home_record": "3-8",
+      "away_record": "3-9"
     },
     {
       "id": "401873151",
@@ -4827,8 +4827,8 @@
       "away_score": null,
       "venue": "MetLife Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "5-5"
+      "home_record": "4-8",
+      "away_record": "6-5"
     },
     {
       "id": "401873149",
@@ -4844,8 +4844,8 @@
       "away_score": null,
       "venue": "M&T Bank Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
-      "away_record": "6-4"
+      "home_record": "4-8",
+      "away_record": "6-5"
     },
     {
       "id": "401873152",
@@ -4861,8 +4861,8 @@
       "away_score": null,
       "venue": "Allegiant Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
-      "away_record": "1-9"
+      "home_record": "5-7",
+      "away_record": "1-10"
     },
     {
       "id": "401873153",
@@ -4879,7 +4879,7 @@
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "9-1"
+      "away_record": "10-1"
     },
     {
       "id": "401873154",
@@ -4896,7 +4896,7 @@
       "venue": "AT&T Stadium",
       "is_favorite": false,
       "home_record": "5-7",
-      "away_record": "7-3"
+      "away_record": "8-3"
     },
     {
       "id": "401873155",
@@ -4913,7 +4913,7 @@
       "venue": "Ford Field",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "6-3-1"
+      "away_record": "7-3-1"
     },
     {
       "id": "401873156",
@@ -4929,8 +4929,8 @@
       "away_score": null,
       "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
-      "away_record": "4-7"
+      "home_record": "8-3",
+      "away_record": "4-8"
     },
     {
       "id": "401873157",
@@ -4946,7 +4946,7 @@
       "away_score": null,
       "venue": "Gillette Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
+      "home_record": "6-5",
       "away_record": "8-3"
     },
     {
@@ -4963,7 +4963,7 @@
       "away_score": null,
       "venue": "SoFi Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
+      "home_record": "1-10",
       "away_record": "8-3"
     },
     {
@@ -4997,8 +4997,8 @@
       "away_score": null,
       "venue": "EverBank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
-      "away_record": "4-5-1"
+      "home_record": "8-3",
+      "away_record": "5-5-1"
     },
     {
       "id": "401873164",
@@ -5014,8 +5014,8 @@
       "away_score": null,
       "venue": "Mercedes-Benz Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
-      "away_record": "3-7"
+      "home_record": "3-8",
+      "away_record": "3-8"
     },
     {
       "id": "401873162",
@@ -5031,8 +5031,8 @@
       "away_score": null,
       "venue": "Huntington Bank Field",
       "is_favorite": false,
-      "home_record": "6-4",
-      "away_record": "3-8"
+      "home_record": "6-5",
+      "away_record": "3-9"
     },
     {
       "id": "401873165",
@@ -5049,7 +5049,7 @@
       "venue": "AT&T Stadium",
       "is_favorite": false,
       "home_record": "5-7",
-      "away_record": "6-3-1"
+      "away_record": "7-3-1"
     },
     {
       "id": "401873166",
@@ -5065,7 +5065,7 @@
       "away_score": null,
       "venue": "Nissan Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
+      "home_record": "1-10",
       "away_record": "7-4"
     },
     {
@@ -5082,7 +5082,7 @@
       "away_score": null,
       "venue": "Hard Rock Stadium",
       "is_favorite": false,
-      "home_record": "1-9",
+      "home_record": "1-10",
       "away_record": "10-1"
     },
     {
@@ -5099,8 +5099,8 @@
       "away_score": null,
       "venue": "MetLife Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "7-3"
+      "home_record": "4-8",
+      "away_record": "8-3"
     },
     {
       "id": "401873167",
@@ -5117,7 +5117,7 @@
       "venue": "Bank of America Stadium",
       "is_favorite": false,
       "home_record": "5-5",
-      "away_record": "6-4"
+      "away_record": "6-5"
     },
     {
       "id": "401873168",
@@ -5133,8 +5133,8 @@
       "away_score": null,
       "venue": "State Farm Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "4-7"
+      "home_record": "3-9",
+      "away_record": "5-7"
     },
     {
       "id": "401873169",
@@ -5167,7 +5167,7 @@
       "away_score": null,
       "venue": "Levi's Stadium",
       "is_favorite": true,
-      "home_record": "9-1",
+      "home_record": "10-1",
       "away_record": "4-7"
     },
     {
@@ -5185,7 +5185,7 @@
       "venue": "Lambeau Field",
       "is_favorite": false,
       "home_record": "6-5",
-      "away_record": "4-6"
+      "away_record": "5-6"
     },
     {
       "id": "401873181",
@@ -5202,7 +5202,7 @@
       "venue": "Highmark Stadium",
       "is_favorite": false,
       "home_record": "10-1",
-      "away_record": "3-8"
+      "away_record": "4-8"
     },
     {
       "id": "401873174",
@@ -5218,8 +5218,8 @@
       "away_score": null,
       "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
-      "away_record": "6-4"
+      "home_record": "8-3",
+      "away_record": "6-5"
     },
     {
       "id": "401873179",
@@ -5236,7 +5236,7 @@
       "venue": "Empower Field at Mile High",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "1-9"
+      "away_record": "1-10"
     },
     {
       "id": "401873176",
@@ -5269,8 +5269,8 @@
       "away_score": null,
       "venue": "Lucas Oil Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "7-3"
+      "home_record": "3-9",
+      "away_record": "8-3"
     },
     {
       "id": "401873178",
@@ -5287,7 +5287,7 @@
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "4-7"
+      "away_record": "5-7"
     },
     {
       "id": "401873185",
@@ -5304,7 +5304,7 @@
       "venue": "SoFi Stadium",
       "is_favorite": false,
       "home_record": "7-4",
-      "away_record": "6-4"
+      "away_record": "6-5"
     },
     {
       "id": "401873173",
@@ -5320,7 +5320,7 @@
       "away_score": null,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "7-3",
+      "home_record": "8-3",
       "away_record": "9-2"
     },
     {
@@ -5337,8 +5337,8 @@
       "away_score": null,
       "venue": "Gillette Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
-      "away_record": "1-9"
+      "home_record": "6-5",
+      "away_record": "1-10"
     },
     {
       "id": "401873186",
@@ -5354,7 +5354,7 @@
       "away_score": null,
       "venue": "Caesars Superdome",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "3-7"
     },
     {
@@ -5371,7 +5371,7 @@
       "away_score": null,
       "venue": "MetLife Stadium",
       "is_favorite": true,
-      "home_record": "6-3-1",
+      "home_record": "7-3-1",
       "away_record": "4-7"
     },
     {
@@ -5388,8 +5388,8 @@
       "away_score": null,
       "venue": "State Farm Stadium",
       "is_favorite": false,
-      "home_record": "3-8",
-      "away_record": "9-1"
+      "home_record": "3-9",
+      "away_record": "10-1"
     },
     {
       "id": "401873175",
@@ -5405,7 +5405,7 @@
       "away_score": null,
       "venue": "Northwest Stadium",
       "is_favorite": false,
-      "home_record": "4-5-1",
+      "home_record": "5-5-1",
       "away_record": "5-7"
     },
     {
@@ -5423,7 +5423,7 @@
       "venue": "Bank of America Stadium",
       "is_favorite": false,
       "home_record": "5-5",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401873183",
@@ -5439,7 +5439,7 @@
       "away_score": null,
       "venue": "M&T Bank Stadium",
       "is_favorite": false,
-      "home_record": "4-7",
+      "home_record": "4-8",
       "away_record": "7-4"
     },
     {
@@ -5456,8 +5456,8 @@
       "away_score": null,
       "venue": "Reliant Stadium",
       "is_favorite": false,
-      "home_record": "4-6",
-      "away_record": "1-9"
+      "home_record": "5-6",
+      "away_record": "1-10"
     },
     {
       "id": "401872910",

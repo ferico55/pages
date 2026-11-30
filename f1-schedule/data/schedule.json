@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-11-29T17:56:03.469191+00:00",
+  "last_updated": "2026-11-30T22:40:33.967356+00:00",
   "races": [
     {
       "round": 1,
@@ -2028,10 +2028,91 @@
       "qualifying_date_utc": "2026-11-28T18:00:00Z",
       "sprint_date_utc": null,
       "status": "completed",
-      "winner": null,
-      "winner_constructor": null,
-      "verstappen_finish": null,
-      "top10": []
+      "winner": "Andrea Kimi Antonelli",
+      "winner_constructor": "Mercedes",
+      "verstappen_finish": "4",
+      "top10": [
+        {
+          "position": "1",
+          "driver": "Andrea Kimi Antonelli",
+          "driver_code": "ANT",
+          "constructor": "Mercedes",
+          "points": 25.0,
+          "points_after": 427.0
+        },
+        {
+          "position": "2",
+          "driver": "George Russell",
+          "driver_code": "RUS",
+          "constructor": "Mercedes",
+          "points": 18.0,
+          "points_after": 282.0
+        },
+        {
+          "position": "3",
+          "driver": "Oscar Piastri",
+          "driver_code": "PIA",
+          "constructor": "McLaren",
+          "points": 15.0,
+          "points_after": 182.0
+        },
+        {
+          "position": "4",
+          "driver": "Max Verstappen",
+          "driver_code": "VER",
+          "constructor": "Red Bull",
+          "points": 12.0,
+          "points_after": 316.0
+        },
+        {
+          "position": "5",
+          "driver": "Lando Norris",
+          "driver_code": "NOR",
+          "constructor": "McLaren",
+          "points": 10.0,
+          "points_after": 274.0
+        },
+        {
+          "position": "6",
+          "driver": "Lewis Hamilton",
+          "driver_code": "HAM",
+          "constructor": "Ferrari",
+          "points": 8.0,
+          "points_after": 275.0
+        },
+        {
+          "position": "7",
+          "driver": "Charles Leclerc",
+          "driver_code": "LEC",
+          "constructor": "Ferrari",
+          "points": 6.0,
+          "points_after": 256.0
+        },
+        {
+          "position": "8",
+          "driver": "Isack Hadjar",
+          "driver_code": "HAD",
+          "constructor": "Red Bull",
+          "points": 4.0,
+          "points_after": 126.0
+        },
+        {
+          "position": "9",
+          "driver": "Liam Lawson",
+          "driver_code": "LAW",
+          "constructor": "RB F1 Team",
+          "points": 2.0,
+          "points_after": 91.0
+        },
+        {
+          "position": "10",
+          "driver": "Gabriel Bortoleto",
+          "driver_code": "BOR",
+          "constructor": "Audi",
+          "points": 1.0,
+          "points_after": 15.0
+        }
+      ]
     },
     {
       "round": 23,
