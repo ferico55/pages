@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-11-30T22:40:33.902533+00:00",
+  "last_updated": "2026-12-02T06:59:30.187320+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -286,10 +286,10 @@
             {
               "team": "Carolina Panthers",
               "abbr": "CAR",
-              "wins": 5,
+              "wins": 6,
               "losses": 5,
               "ties": 0,
-              "win_pct": 0.5,
+              "win_pct": 0.54545456,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -297,9 +297,9 @@
               "team": "Tampa Bay Buccaneers",
               "abbr": "TB",
               "wins": 3,
-              "losses": 7,
+              "losses": 8,
               "ties": 0,
-              "win_pct": 0.3,
+              "win_pct": 0.27272728,
               "division_rank": 2,
               "is_eagles": false
             },

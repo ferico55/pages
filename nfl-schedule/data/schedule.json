@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-11-30T22:40:33.811533+00:00",
+  "last_updated": "2026-12-02T06:59:30.144820+00:00",
   "games": [
     {
       "id": "401873271",
@@ -17,7 +17,7 @@
       "venue": "Tom Benson Hall of Fame Stadium",
       "is_favorite": false,
       "home_record": "3-9",
-      "away_record": "5-5"
+      "away_record": "6-5"
     },
     {
       "id": "401873272",
@@ -153,7 +153,7 @@
       "venue": "MetLife Stadium",
       "is_favorite": false,
       "home_record": "4-8",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401873277",
@@ -187,7 +187,7 @@
       "venue": "Highmark Stadium",
       "is_favorite": false,
       "home_record": "10-1",
-      "away_record": "5-5"
+      "away_record": "6-5"
     },
     {
       "id": "401874393",
@@ -357,7 +357,7 @@
       "venue": "EverBank Stadium",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "5-5"
+      "away_record": "6-5"
     },
     {
       "id": "401873613",
@@ -526,7 +526,7 @@
       "away_score": 15,
       "venue": "Raymond James Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "8-3"
     },
     {
@@ -679,7 +679,7 @@
       "away_score": 13,
       "venue": "Bank of America Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
+      "home_record": "6-5",
       "away_record": "5-6"
     },
     {
@@ -714,7 +714,7 @@
       "venue": "EverBank Stadium",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401874048",
@@ -3607,23 +3607,6 @@
       "away_record": "7-2"
     },
     {
-      "id": "401873094",
-      "week": 12,
-      "season_type": "regular",
-      "date_utc": "2026-12-01T01:15Z",
-      "status": "scheduled",
-      "home_team": "Tampa Bay Buccaneers",
-      "home_abbr": "TB",
-      "away_team": "Carolina Panthers",
-      "away_abbr": "CAR",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Raymond James Stadium",
-      "is_favorite": false,
-      "home_record": "3-7",
-      "away_record": "5-5"
-    },
-    {
       "id": "401873079",
       "week": 12,
       "season_type": "regular",
@@ -3879,6 +3862,23 @@
       "away_record": "4-7"
     },
     {
+      "id": "401873094",
+      "week": 12,
+      "season_type": "regular",
+      "date_utc": "2026-12-01T01:15Z",
+      "status": "final",
+      "home_team": "Tampa Bay Buccaneers",
+      "home_abbr": "TB",
+      "away_team": "Carolina Panthers",
+      "away_abbr": "CAR",
+      "home_score": 20,
+      "away_score": 38,
+      "venue": "Raymond James Stadium",
+      "is_favorite": false,
+      "home_record": "3-7",
+      "away_record": "5-5"
+    },
+    {
       "id": "401873096",
       "week": 13,
       "season_type": "regular",
@@ -4011,7 +4011,7 @@
       "away_score": null,
       "venue": "Raymond James Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "1-10"
     },
     {
@@ -4063,7 +4063,7 @@
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "5-5"
+      "away_record": "6-5"
     },
     {
       "id": "401873105",
@@ -4131,6 +4131,23 @@
       "venue": "Gillette Stadium",
       "is_favorite": false,
       "home_record": "6-5",
+      "away_record": "8-3"
+    },
+    {
+      "id": "401873119",
+      "week": 14,
+      "season_type": "regular",
+      "date_utc": "2026-12-13T18:00Z",
+      "status": "scheduled",
+      "home_team": "Cincinnati Bengals",
+      "home_abbr": "CIN",
+      "away_team": "Kansas City Chiefs",
+      "away_abbr": "KC",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Paycor Stadium",
+      "is_favorite": false,
+      "home_record": "8-3",
       "away_record": "8-3"
     },
     {
@@ -4249,7 +4266,7 @@
       "away_score": null,
       "venue": "Bank of America Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
+      "home_record": "6-5",
       "away_record": "3-8"
     },
     {
@@ -4267,7 +4284,7 @@
       "venue": "M&T Bank Stadium",
       "is_favorite": false,
       "home_record": "4-8",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401873118",
@@ -4285,23 +4302,6 @@
       "is_favorite": false,
       "home_record": "5-7",
       "away_record": "1-10"
-    },
-    {
-      "id": "401873119",
-      "week": 14,
-      "season_type": "regular",
-      "date_utc": "2026-12-13T21:25Z",
-      "status": "scheduled",
-      "home_team": "Cincinnati Bengals",
-      "home_abbr": "CIN",
-      "away_team": "Kansas City Chiefs",
-      "away_abbr": "KC",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Paycor Stadium",
-      "is_favorite": false,
-      "home_record": "8-3",
-      "away_record": "8-3"
     },
     {
       "id": "401873120",
@@ -4504,7 +4504,7 @@
       "away_score": null,
       "venue": "Raymond James Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "3-8"
     },
     {
@@ -4538,7 +4538,7 @@
       "away_score": null,
       "venue": "Bank of America Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
+      "home_record": "6-5",
       "away_record": "8-3"
     },
     {
@@ -4726,7 +4726,7 @@
       "venue": "Mercedes-Benz Stadium",
       "is_favorite": false,
       "home_record": "3-8",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401873145",
@@ -4777,7 +4777,7 @@
       "venue": "Acrisure Stadium",
       "is_favorite": false,
       "home_record": "7-4",
-      "away_record": "5-5"
+      "away_record": "6-5"
     },
     {
       "id": "401873150",
@@ -4980,7 +4980,7 @@
       "away_score": null,
       "venue": "Raymond James Stadium",
       "is_favorite": false,
-      "home_record": "3-7",
+      "home_record": "3-8",
       "away_record": "7-4"
     },
     {
@@ -5116,7 +5116,7 @@
       "away_score": null,
       "venue": "Bank of America Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
+      "home_record": "6-5",
       "away_record": "6-5"
     },
     {
@@ -5355,7 +5355,7 @@
       "venue": "Caesars Superdome",
       "is_favorite": false,
       "home_record": "3-8",
-      "away_record": "3-7"
+      "away_record": "3-8"
     },
     {
       "id": "401873182",
@@ -5422,7 +5422,7 @@
       "away_score": null,
       "venue": "Bank of America Stadium",
       "is_favorite": false,
-      "home_record": "5-5",
+      "home_record": "6-5",
       "away_record": "3-8"
     },
     {
