@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-03T11:41:06.765170+00:00",
+  "last_updated": "2026-12-04T18:04:57.447065+00:00",
   "games": [
     {
       "id": "401873271",
@@ -237,8 +237,8 @@
       "away_score": 20,
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
-      "home_record": "8-3",
-      "away_record": "7-4"
+      "home_record": "9-3",
+      "away_record": "7-5"
     },
     {
       "id": "401873281",
@@ -458,7 +458,7 @@
       "away_score": 0,
       "venue": "SoFi Stadium",
       "is_favorite": false,
-      "home_record": "7-4",
+      "home_record": "7-5",
       "away_record": "3-8"
     },
     {
@@ -527,7 +527,7 @@
       "venue": "Raymond James Stadium",
       "is_favorite": false,
       "home_record": "3-8",
-      "away_record": "8-3"
+      "away_record": "9-3"
     },
     {
       "id": "401874101",
@@ -629,7 +629,7 @@
       "venue": "SoFi Stadium",
       "is_favorite": false,
       "home_record": "1-10",
-      "away_record": "7-4"
+      "away_record": "7-5"
     },
     {
       "id": "401873302",
@@ -764,7 +764,7 @@
       "away_score": 9,
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
-      "home_record": "8-3",
+      "home_record": "9-3",
       "away_record": "6-5"
     },
     {
@@ -3883,13 +3883,13 @@
       "week": 13,
       "season_type": "regular",
       "date_utc": "2026-12-04T01:15Z",
-      "status": "scheduled",
+      "status": "final",
       "home_team": "Los Angeles Rams",
       "home_abbr": "LAR",
       "away_team": "Kansas City Chiefs",
       "away_abbr": "KC",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 10,
+      "away_score": 17,
       "venue": "SoFi Stadium",
       "is_favorite": false,
       "home_record": "7-4",
@@ -4148,7 +4148,7 @@
       "venue": "Paycor Stadium",
       "is_favorite": false,
       "home_record": "8-3",
-      "away_record": "8-3"
+      "away_record": "9-3"
     },
     {
       "id": "401873110",
@@ -4318,7 +4318,7 @@
       "venue": "Levi's Stadium",
       "is_favorite": false,
       "home_record": "10-1",
-      "away_record": "7-4"
+      "away_record": "7-5"
     },
     {
       "id": "401873121",
@@ -4606,7 +4606,7 @@
       "away_score": null,
       "venue": "SoFi Stadium",
       "is_favorite": false,
-      "home_record": "7-4",
+      "home_record": "7-5",
       "away_record": "5-7"
     },
     {
@@ -4640,7 +4640,7 @@
       "away_score": null,
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
-      "home_record": "8-3",
+      "home_record": "9-3",
       "away_record": "6-5"
     },
     {
@@ -4709,7 +4709,7 @@
       "venue": "Lumen Field",
       "is_favorite": false,
       "home_record": "6-5",
-      "away_record": "7-4"
+      "away_record": "7-5"
     },
     {
       "id": "401873146",
@@ -4878,7 +4878,7 @@
       "away_score": null,
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
-      "home_record": "8-3",
+      "home_record": "9-3",
       "away_record": "10-1"
     },
     {
@@ -4964,7 +4964,7 @@
       "venue": "SoFi Stadium",
       "is_favorite": false,
       "home_record": "1-10",
-      "away_record": "8-3"
+      "away_record": "9-3"
     },
     {
       "id": "401873159",
@@ -4981,7 +4981,7 @@
       "venue": "Raymond James Stadium",
       "is_favorite": false,
       "home_record": "3-8",
-      "away_record": "7-4"
+      "away_record": "7-5"
     },
     {
       "id": "401873160",
@@ -5286,7 +5286,7 @@
       "away_score": null,
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
-      "home_record": "8-3",
+      "home_record": "9-3",
       "away_record": "5-7"
     },
     {
@@ -5303,7 +5303,7 @@
       "away_score": null,
       "venue": "SoFi Stadium",
       "is_favorite": false,
-      "home_record": "7-4",
+      "home_record": "7-5",
       "away_record": "6-5"
     },
     {

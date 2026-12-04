@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-03T11:41:06.831225+00:00",
+  "last_updated": "2026-12-04T18:04:57.625043+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -144,18 +144,18 @@
           "name": "AFC West",
           "teams": [
             {
-              "team": "Denver Broncos",
-              "abbr": "DEN",
-              "wins": 8,
+              "team": "Kansas City Chiefs",
+              "abbr": "KC",
+              "wins": 9,
               "losses": 3,
               "ties": 0,
-              "win_pct": 0.72727275,
+              "win_pct": 0.75,
               "division_rank": 1,
               "is_eagles": false
             },
             {
-              "team": "Kansas City Chiefs",
-              "abbr": "KC",
+              "team": "Denver Broncos",
+              "abbr": "DEN",
               "wins": 8,
               "losses": 3,
               "ties": 0,
@@ -342,9 +342,9 @@
               "team": "Los Angeles Rams",
               "abbr": "LAR",
               "wins": 7,
-              "losses": 4,
+              "losses": 5,
               "ties": 0,
-              "win_pct": 0.6363636,
+              "win_pct": 0.5833333,
               "division_rank": 2,
               "is_eagles": false
             },
