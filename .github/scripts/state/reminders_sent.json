@@ -1,6 +1,7 @@
 {
   "23-gp": {
-    "3day": true
+    "3day": true,
+    "24h": true
   },
   "401873104": {
     "3day": true
