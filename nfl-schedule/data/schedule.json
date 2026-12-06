@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-05T18:05:53.649158+00:00",
+  "last_updated": "2026-12-06T17:57:12.687899+00:00",
   "games": [
     {
       "id": "401873271",
@@ -3879,23 +3879,6 @@
       "away_record": "5-5"
     },
     {
-      "id": "401873096",
-      "week": 13,
-      "season_type": "regular",
-      "date_utc": "2026-12-04T01:15Z",
-      "status": "final",
-      "home_team": "Los Angeles Rams",
-      "home_abbr": "LAR",
-      "away_team": "Kansas City Chiefs",
-      "away_abbr": "KC",
-      "home_score": 10,
-      "away_score": 17,
-      "venue": "SoFi Stadium",
-      "is_favorite": false,
-      "home_record": "7-4",
-      "away_record": "8-3"
-    },
-    {
       "id": "401873098",
       "week": 13,
       "season_type": "regular",
@@ -4098,6 +4081,23 @@
       "is_favorite": false,
       "home_record": "7-4",
       "away_record": "5-6"
+    },
+    {
+      "id": "401873096",
+      "week": 13,
+      "season_type": "regular",
+      "date_utc": "2026-12-04T01:15Z",
+      "status": "final",
+      "home_team": "Los Angeles Rams",
+      "home_abbr": "LAR",
+      "away_team": "Kansas City Chiefs",
+      "away_abbr": "KC",
+      "home_score": 10,
+      "away_score": 17,
+      "venue": "SoFi Stadium",
+      "is_favorite": false,
+      "home_record": "7-4",
+      "away_record": "8-3"
     },
     {
       "id": "401873108",
