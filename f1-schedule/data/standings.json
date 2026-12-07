@@ -1,13 +1,13 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-06T17:57:12.813676+00:00",
+  "last_updated": "2026-12-07T22:57:58.366429+00:00",
   "drivers": [
     {
       "position": 1,
       "driver": "Andrea Kimi Antonelli",
       "driver_code": "ANT",
       "constructor": "Mercedes",
-      "points": 427.0,
+      "points": 442.0,
       "wins": 10,
       "is_red_bull": false
     },
@@ -16,8 +16,8 @@
       "driver": "Max Verstappen",
       "driver_code": "VER",
       "constructor": "Red Bull",
-      "points": 316.0,
-      "wins": 4,
+      "points": 341.0,
+      "wins": 5,
       "is_red_bull": true
     },
     {
@@ -25,26 +25,26 @@
       "driver": "George Russell",
       "driver_code": "RUS",
       "constructor": "Mercedes",
-      "points": 282.0,
+      "points": 294.0,
       "wins": 3,
       "is_red_bull": false
     },
     {
       "position": 4,
-      "driver": "Lewis Hamilton",
-      "driver_code": "HAM",
-      "constructor": "Ferrari",
-      "points": 275.0,
-      "wins": 1,
+      "driver": "Lando Norris",
+      "driver_code": "NOR",
+      "constructor": "McLaren",
+      "points": 284.0,
+      "wins": 3,
       "is_red_bull": false
     },
     {
       "position": 5,
-      "driver": "Lando Norris",
-      "driver_code": "NOR",
-      "constructor": "McLaren",
-      "points": 274.0,
-      "wins": 3,
+      "driver": "Lewis Hamilton",
+      "driver_code": "HAM",
+      "constructor": "Ferrari",
+      "points": 283.0,
+      "wins": 1,
       "is_red_bull": false
     },
     {
@@ -52,7 +52,7 @@
       "driver": "Charles Leclerc",
       "driver_code": "LEC",
       "constructor": "Ferrari",
-      "points": 256.0,
+      "points": 262.0,
       "wins": 1,
       "is_red_bull": false
     },
@@ -61,7 +61,7 @@
       "driver": "Oscar Piastri",
       "driver_code": "PIA",
       "constructor": "McLaren",
-      "points": 182.0,
+      "points": 200.0,
       "wins": 0,
       "is_red_bull": false
     },
@@ -70,7 +70,7 @@
       "driver": "Isack Hadjar",
       "driver_code": "HAD",
       "constructor": "Red Bull",
-      "points": 126.0,
+      "points": 130.0,
       "wins": 0,
       "is_red_bull": true
     },
@@ -88,7 +88,7 @@
       "driver": "Pierre Gasly",
       "driver_code": "GAS",
       "constructor": "Alpine F1 Team",
-      "points": 52.0,
+      "points": 54.0,
       "wins": 0,
       "is_red_bull": false
     },
@@ -115,7 +115,7 @@
       "driver": "Oliver Bearman",
       "driver_code": "BEA",
       "constructor": "Haas F1 Team",
-      "points": 23.0,
+      "points": 24.0,
       "wins": 0,
       "is_red_bull": false
     },
@@ -232,28 +232,28 @@
     {
       "position": 1,
       "constructor": "Mercedes",
-      "points": 709.0,
+      "points": 736.0,
       "wins": 13,
       "is_red_bull": false
     },
     {
       "position": 2,
       "constructor": "Ferrari",
-      "points": 531.0,
+      "points": 545.0,
       "wins": 2,
       "is_red_bull": false
     },
     {
       "position": 3,
       "constructor": "Red Bull",
-      "points": 456.0,
-      "wins": 4,
+      "points": 485.0,
+      "wins": 5,
       "is_red_bull": true
     },
     {
       "position": 4,
       "constructor": "McLaren",
-      "points": 456.0,
+      "points": 484.0,
       "wins": 3,
       "is_red_bull": false
     },
@@ -267,14 +267,14 @@
     {
       "position": 6,
       "constructor": "Alpine F1 Team",
-      "points": 87.0,
+      "points": 89.0,
       "wins": 0,
       "is_red_bull": false
     },
     {
       "position": 7,
       "constructor": "Haas F1 Team",
-      "points": 31.0,
+      "points": 32.0,
       "wins": 0,
       "is_red_bull": false
     },
