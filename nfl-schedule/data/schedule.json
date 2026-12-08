@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-07T22:57:58.224512+00:00",
+  "last_updated": "2026-12-08T21:25:45.628928+00:00",
   "games": [
     {
       "id": "401873271",
@@ -288,8 +288,8 @@
       "away_score": 17,
       "venue": "Lumen Field",
       "is_favorite": false,
-      "home_record": "6-5",
-      "away_record": "5-7"
+      "home_record": "7-5",
+      "away_record": "5-8"
     },
     {
       "id": "401873286",
@@ -544,7 +544,7 @@
       "venue": "State Farm Stadium",
       "is_favorite": false,
       "home_record": "4-9",
-      "away_record": "5-7"
+      "away_record": "5-8"
     },
     {
       "id": "401873297",
@@ -561,7 +561,7 @@
       "venue": "Nissan Stadium",
       "is_favorite": false,
       "home_record": "2-10",
-      "away_record": "6-5"
+      "away_record": "7-5"
     },
     {
       "id": "401873298",
@@ -730,7 +730,7 @@
       "away_score": 27,
       "venue": "AT&T Stadium",
       "is_favorite": false,
-      "home_record": "5-7",
+      "home_record": "5-8",
       "away_record": "3-9"
     },
     {
@@ -765,7 +765,7 @@
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
       "home_record": "9-3",
-      "away_record": "6-5"
+      "away_record": "7-5"
     },
     {
       "id": "401873301",
@@ -3879,23 +3879,6 @@
       "away_record": "5-5"
     },
     {
-      "id": "401873108",
-      "week": 13,
-      "season_type": "regular",
-      "date_utc": "2026-12-08T01:15Z",
-      "status": "scheduled",
-      "home_team": "Seattle Seahawks",
-      "home_abbr": "SEA",
-      "away_team": "Dallas Cowboys",
-      "away_abbr": "DAL",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Lumen Field",
-      "is_favorite": false,
-      "home_record": "6-5",
-      "away_record": "5-7"
-    },
-    {
       "id": "401873096",
       "week": 13,
       "season_type": "regular",
@@ -4117,6 +4100,23 @@
       "away_record": "5-6"
     },
     {
+      "id": "401873108",
+      "week": 13,
+      "season_type": "regular",
+      "date_utc": "2026-12-08T01:15Z",
+      "status": "final",
+      "home_team": "Seattle Seahawks",
+      "home_abbr": "SEA",
+      "away_team": "Dallas Cowboys",
+      "away_abbr": "DAL",
+      "home_score": 36,
+      "away_score": 10,
+      "venue": "Lumen Field",
+      "is_favorite": false,
+      "home_record": "6-5",
+      "away_record": "5-7"
+    },
+    {
       "id": "401873109",
       "week": 14,
       "season_type": "regular",
@@ -4334,7 +4334,7 @@
       "away_score": null,
       "venue": "Lumen Field",
       "is_favorite": false,
-      "home_record": "6-5",
+      "home_record": "7-5",
       "away_record": "7-4-1"
     },
     {
@@ -4403,7 +4403,7 @@
       "venue": "Lincoln Financial Field",
       "is_favorite": true,
       "home_record": "4-8",
-      "away_record": "6-5"
+      "away_record": "7-5"
     },
     {
       "id": "401873126",
@@ -4607,7 +4607,7 @@
       "venue": "SoFi Stadium",
       "is_favorite": false,
       "home_record": "7-5",
-      "away_record": "5-7"
+      "away_record": "5-8"
     },
     {
       "id": "401873138",
@@ -4708,7 +4708,7 @@
       "away_score": null,
       "venue": "Lumen Field",
       "is_favorite": false,
-      "home_record": "6-5",
+      "home_record": "7-5",
       "away_record": "7-5"
     },
     {
@@ -4895,7 +4895,7 @@
       "away_score": null,
       "venue": "AT&T Stadium",
       "is_favorite": false,
-      "home_record": "5-7",
+      "home_record": "5-8",
       "away_record": "8-4"
     },
     {
@@ -4914,6 +4914,278 @@
       "is_favorite": false,
       "home_record": "9-3",
       "away_record": "7-4-1"
+    },
+    {
+      "id": "401873156",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-01T01:15Z",
+      "status": "scheduled",
+      "home_team": "Cincinnati Bengals",
+      "home_abbr": "CIN",
+      "away_team": "Baltimore Ravens",
+      "away_abbr": "BAL",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Paycor Stadium",
+      "is_favorite": false,
+      "home_record": "8-4",
+      "away_record": "4-8"
+    },
+    {
+      "id": "401873157",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T05:00Z",
+      "status": "scheduled",
+      "home_team": "New England Patriots",
+      "home_abbr": "NE",
+      "away_team": "Denver Broncos",
+      "away_abbr": "DEN",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Gillette Stadium",
+      "is_favorite": false,
+      "home_record": "7-5",
+      "away_record": "9-3"
+    },
+    {
+      "id": "401873158",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T05:00Z",
+      "status": "scheduled",
+      "home_team": "Los Angeles Chargers",
+      "home_abbr": "LAC",
+      "away_team": "Kansas City Chiefs",
+      "away_abbr": "KC",
+      "home_score": null,
+      "away_score": null,
+      "venue": "SoFi Stadium",
+      "is_favorite": false,
+      "home_record": "1-11",
+      "away_record": "9-3"
+    },
+    {
+      "id": "401873159",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T05:00Z",
+      "status": "scheduled",
+      "home_team": "Tampa Bay Buccaneers",
+      "home_abbr": "TB",
+      "away_team": "Los Angeles Rams",
+      "away_abbr": "LAR",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Raymond James Stadium",
+      "is_favorite": false,
+      "home_record": "4-8",
+      "away_record": "7-5"
+    },
+    {
+      "id": "401873160",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T05:00Z",
+      "status": "scheduled",
+      "home_team": "Jacksonville Jaguars",
+      "home_abbr": "JAX",
+      "away_team": "Washington Commanders",
+      "away_abbr": "WSH",
+      "home_score": null,
+      "away_score": null,
+      "venue": "EverBank Stadium",
+      "is_favorite": false,
+      "home_record": "8-4",
+      "away_record": "5-6-1"
+    },
+    {
+      "id": "401873164",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T18:00Z",
+      "status": "scheduled",
+      "home_team": "Atlanta Falcons",
+      "home_abbr": "ATL",
+      "away_team": "New Orleans Saints",
+      "away_abbr": "NO",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Mercedes-Benz Stadium",
+      "is_favorite": false,
+      "home_record": "3-9",
+      "away_record": "3-9"
+    },
+    {
+      "id": "401873162",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T18:00Z",
+      "status": "scheduled",
+      "home_team": "Cleveland Browns",
+      "home_abbr": "CLE",
+      "away_team": "Indianapolis Colts",
+      "away_abbr": "IND",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Huntington Bank Field",
+      "is_favorite": false,
+      "home_record": "7-5",
+      "away_record": "3-9"
+    },
+    {
+      "id": "401873165",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T18:00Z",
+      "status": "scheduled",
+      "home_team": "Dallas Cowboys",
+      "home_abbr": "DAL",
+      "away_team": "New York Giants",
+      "away_abbr": "NYG",
+      "home_score": null,
+      "away_score": null,
+      "venue": "AT&T Stadium",
+      "is_favorite": false,
+      "home_record": "5-8",
+      "away_record": "7-4-1"
+    },
+    {
+      "id": "401873166",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T18:00Z",
+      "status": "scheduled",
+      "home_team": "Tennessee Titans",
+      "home_abbr": "TEN",
+      "away_team": "Pittsburgh Steelers",
+      "away_abbr": "PIT",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Nissan Stadium",
+      "is_favorite": false,
+      "home_record": "2-10",
+      "away_record": "8-4"
+    },
+    {
+      "id": "401873161",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T18:00Z",
+      "status": "scheduled",
+      "home_team": "Miami Dolphins",
+      "home_abbr": "MIA",
+      "away_team": "Buffalo Bills",
+      "away_abbr": "BUF",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Hard Rock Stadium",
+      "is_favorite": false,
+      "home_record": "1-11",
+      "away_record": "10-2"
+    },
+    {
+      "id": "401873163",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T18:00Z",
+      "status": "scheduled",
+      "home_team": "New York Jets",
+      "home_abbr": "NYJ",
+      "away_team": "Minnesota Vikings",
+      "away_abbr": "MIN",
+      "home_score": null,
+      "away_score": null,
+      "venue": "MetLife Stadium",
+      "is_favorite": false,
+      "home_record": "4-8",
+      "away_record": "9-3"
+    },
+    {
+      "id": "401873167",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T18:00Z",
+      "status": "scheduled",
+      "home_team": "Carolina Panthers",
+      "home_abbr": "CAR",
+      "away_team": "Seattle Seahawks",
+      "away_abbr": "SEA",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Bank of America Stadium",
+      "is_favorite": false,
+      "home_record": "6-6",
+      "away_record": "7-5"
+    },
+    {
+      "id": "401873168",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T21:05Z",
+      "status": "scheduled",
+      "home_team": "Arizona Cardinals",
+      "home_abbr": "ARI",
+      "away_team": "Las Vegas Raiders",
+      "away_abbr": "LV",
+      "home_score": null,
+      "away_score": null,
+      "venue": "State Farm Stadium",
+      "is_favorite": false,
+      "home_record": "4-9",
+      "away_record": "5-7"
+    },
+    {
+      "id": "401873169",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-03T21:25Z",
+      "status": "scheduled",
+      "home_team": "Chicago Bears",
+      "home_abbr": "CHI",
+      "away_team": "Detroit Lions",
+      "away_abbr": "DET",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Soldier Field",
+      "is_favorite": false,
+      "home_record": "10-2",
+      "away_record": "9-3"
+    },
+    {
+      "id": "401873170",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-04T01:20Z",
+      "status": "scheduled",
+      "home_team": "San Francisco 49ers",
+      "home_abbr": "SF",
+      "away_team": "Philadelphia Eagles",
+      "away_abbr": "PHI",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Levi's Stadium",
+      "is_favorite": true,
+      "home_record": "11-1",
+      "away_record": "4-8"
+    },
+    {
+      "id": "401873171",
+      "week": 17,
+      "season_type": "regular",
+      "date_utc": "2027-01-05T01:15Z",
+      "status": "scheduled",
+      "home_team": "Green Bay Packers",
+      "home_abbr": "GB",
+      "away_team": "Houston Texans",
+      "away_abbr": "HOU",
+      "home_score": null,
+      "away_score": null,
+      "venue": "Lambeau Field",
+      "is_favorite": false,
+      "home_record": "7-5",
+      "away_record": "5-7"
     },
     {
       "id": "401873181",
@@ -5032,7 +5304,7 @@
       "venue": "SoFi Stadium",
       "is_favorite": false,
       "home_record": "7-5",
-      "away_record": "6-5"
+      "away_record": "7-5"
     },
     {
       "id": "401873173",
@@ -5134,7 +5406,7 @@
       "venue": "Northwest Stadium",
       "is_favorite": false,
       "home_record": "5-6-1",
-      "away_record": "5-7"
+      "away_record": "5-8"
     },
     {
       "id": "401873172",

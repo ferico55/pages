@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-07T22:57:58.300842+00:00",
+  "last_updated": "2026-12-08T21:25:45.879695+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -217,9 +217,9 @@
               "team": "Dallas Cowboys",
               "abbr": "DAL",
               "wins": 5,
-              "losses": 7,
+              "losses": 8,
               "ties": 0,
-              "win_pct": 0.41666666,
+              "win_pct": 0.3846154,
               "division_rank": 3,
               "is_eagles": false
             },
@@ -339,8 +339,8 @@
               "is_eagles": false
             },
             {
-              "team": "Los Angeles Rams",
-              "abbr": "LAR",
+              "team": "Seattle Seahawks",
+              "abbr": "SEA",
               "wins": 7,
               "losses": 5,
               "ties": 0,
@@ -349,12 +349,12 @@
               "is_eagles": false
             },
             {
-              "team": "Seattle Seahawks",
-              "abbr": "SEA",
-              "wins": 6,
+              "team": "Los Angeles Rams",
+              "abbr": "LAR",
+              "wins": 7,
               "losses": 5,
               "ties": 0,
-              "win_pct": 0.54545456,
+              "win_pct": 0.5833333,
               "division_rank": 3,
               "is_eagles": false
             },
