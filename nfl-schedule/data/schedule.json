@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-10T00:09:55.531437+00:00",
+  "last_updated": "2026-12-11T02:41:58.871453+00:00",
   "games": [
     {
       "id": "401873271",
@@ -4121,13 +4121,13 @@
       "week": 14,
       "season_type": "regular",
       "date_utc": "2026-12-11T01:15Z",
-      "status": "scheduled",
+      "status": "in_progress",
       "home_team": "New England Patriots",
       "home_abbr": "NE",
       "away_team": "Minnesota Vikings",
       "away_abbr": "MIN",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 3,
+      "away_score": 0,
       "venue": "Gillette Stadium",
       "is_favorite": false,
       "home_record": "7-5",
