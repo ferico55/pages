@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-11T02:41:58.871453+00:00",
+  "last_updated": "2026-12-12T02:33:02.747164+00:00",
   "games": [
     {
       "id": "401873271",
@@ -67,7 +67,7 @@
       "away_score": 13,
       "venue": "Gillette Stadium",
       "is_favorite": false,
-      "home_record": "7-5",
+      "home_record": "7-6",
       "away_record": "3-9"
     },
     {
@@ -221,7 +221,7 @@
       "venue": "MetLife Stadium",
       "is_favorite": false,
       "home_record": "7-4-1",
-      "away_record": "9-3"
+      "away_record": "10-3"
     },
     {
       "id": "401873283",
@@ -441,7 +441,7 @@
       "away_score": 13,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "9-3",
+      "home_record": "10-3",
       "away_record": "4-8"
     },
     {
@@ -509,7 +509,7 @@
       "away_score": 21,
       "venue": "Gillette Stadium",
       "is_favorite": true,
-      "home_record": "7-5",
+      "home_record": "7-6",
       "away_record": "4-8"
     },
     {
@@ -595,7 +595,7 @@
       "venue": "Huntington Bank Field",
       "is_favorite": false,
       "home_record": "7-5",
-      "away_record": "7-5"
+      "away_record": "7-6"
     },
     {
       "id": "401873641",
@@ -799,7 +799,7 @@
       "venue": "Empower Field at Mile High",
       "is_favorite": false,
       "home_record": "9-3",
-      "away_record": "9-3"
+      "away_record": "10-3"
     },
     {
       "id": "401873308",
@@ -4121,13 +4121,13 @@
       "week": 14,
       "season_type": "regular",
       "date_utc": "2026-12-11T01:15Z",
-      "status": "in_progress",
+      "status": "final",
       "home_team": "New England Patriots",
       "home_abbr": "NE",
       "away_team": "Minnesota Vikings",
       "away_abbr": "MIN",
-      "home_score": 3,
-      "away_score": 0,
+      "home_score": 9,
+      "away_score": 10,
       "venue": "Gillette Stadium",
       "is_favorite": false,
       "home_record": "7-5",
@@ -4623,7 +4623,7 @@
       "away_score": null,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "9-3",
+      "home_record": "10-3",
       "away_record": "9-3"
     },
     {
@@ -4641,7 +4641,7 @@
       "venue": "Arrowhead Stadium",
       "is_favorite": false,
       "home_record": "9-3",
-      "away_record": "7-5"
+      "away_record": "7-6"
     },
     {
       "id": "401873140",
@@ -4759,7 +4759,7 @@
       "away_score": null,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "9-3",
+      "home_record": "10-3",
       "away_record": "5-6-1"
     },
     {
@@ -4828,7 +4828,7 @@
       "venue": "MetLife Stadium",
       "is_favorite": false,
       "home_record": "4-8",
-      "away_record": "7-5"
+      "away_record": "7-6"
     },
     {
       "id": "401873149",
@@ -4946,7 +4946,7 @@
       "away_score": null,
       "venue": "Gillette Stadium",
       "is_favorite": false,
-      "home_record": "7-5",
+      "home_record": "7-6",
       "away_record": "9-3"
     },
     {
@@ -5100,7 +5100,7 @@
       "venue": "MetLife Stadium",
       "is_favorite": false,
       "home_record": "4-8",
-      "away_record": "9-3"
+      "away_record": "10-3"
     },
     {
       "id": "401873167",
@@ -5320,7 +5320,7 @@
       "away_score": null,
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
-      "home_record": "9-3",
+      "home_record": "10-3",
       "away_record": "10-2"
     },
     {
@@ -5337,7 +5337,7 @@
       "away_score": null,
       "venue": "Gillette Stadium",
       "is_favorite": false,
-      "home_record": "7-5",
+      "home_record": "7-6",
       "away_record": "1-11"
     },
     {

@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-11T02:41:58.919987+00:00",
+  "last_updated": "2026-12-12T02:33:02.898926+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -22,9 +22,9 @@
               "team": "New England Patriots",
               "abbr": "NE",
               "wins": 7,
-              "losses": 5,
+              "losses": 6,
               "ties": 0,
-              "win_pct": 0.5833333,
+              "win_pct": 0.53846157,
               "division_rank": 2,
               "is_eagles": false
             },
@@ -249,18 +249,18 @@
               "is_eagles": false
             },
             {
-              "team": "Detroit Lions",
-              "abbr": "DET",
-              "wins": 9,
+              "team": "Minnesota Vikings",
+              "abbr": "MIN",
+              "wins": 10,
               "losses": 3,
               "ties": 0,
-              "win_pct": 0.75,
+              "win_pct": 0.7692308,
               "division_rank": 2,
               "is_eagles": false
             },
             {
-              "team": "Minnesota Vikings",
-              "abbr": "MIN",
+              "team": "Detroit Lions",
+              "abbr": "DET",
               "wins": 9,
               "losses": 3,
               "ties": 0,
