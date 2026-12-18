@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-17T15:51:20.005191+00:00",
+  "last_updated": "2026-12-18T15:49:05.950475+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -177,9 +177,9 @@
               "team": "Los Angeles Chargers",
               "abbr": "LAC",
               "wins": 2,
-              "losses": 11,
+              "losses": 12,
               "ties": 0,
-              "win_pct": 0.15384616,
+              "win_pct": 0.14285715,
               "division_rank": 4,
               "is_eagles": false
             }
@@ -331,10 +331,10 @@
             {
               "team": "San Francisco 49ers",
               "abbr": "SF",
-              "wins": 12,
+              "wins": 13,
               "losses": 1,
               "ties": 0,
-              "win_pct": 0.9230769,
+              "win_pct": 0.9285714,
               "division_rank": 1,
               "is_eagles": false
             },
