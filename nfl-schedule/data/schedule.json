@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-18T15:49:05.732429+00:00",
+  "last_updated": "2026-12-19T15:01:06.372551+00:00",
   "games": [
     {
       "id": "401873271",
@@ -4372,23 +4372,6 @@
       "away_record": "8-4"
     },
     {
-      "id": "401873124",
-      "week": 15,
-      "season_type": "regular",
-      "date_utc": "2026-12-18T01:15Z",
-      "status": "final",
-      "home_team": "Los Angeles Chargers",
-      "home_abbr": "LAC",
-      "away_team": "San Francisco 49ers",
-      "away_abbr": "SF",
-      "home_score": 21,
-      "away_score": 31,
-      "venue": "SoFi Stadium",
-      "is_favorite": false,
-      "home_record": "2-11",
-      "away_record": "12-1"
-    },
-    {
       "id": "401873125",
       "week": 15,
       "season_type": "regular",
@@ -4421,6 +4404,23 @@
       "is_favorite": false,
       "home_record": "11-2",
       "away_record": "11-2"
+    },
+    {
+      "id": "401873124",
+      "week": 15,
+      "season_type": "regular",
+      "date_utc": "2026-12-18T01:15Z",
+      "status": "final",
+      "home_team": "Los Angeles Chargers",
+      "home_abbr": "LAC",
+      "away_team": "San Francisco 49ers",
+      "away_abbr": "SF",
+      "home_score": 21,
+      "away_score": 31,
+      "venue": "SoFi Stadium",
+      "is_favorite": false,
+      "home_record": "2-11",
+      "away_record": "12-1"
     },
     {
       "id": "401873133",
