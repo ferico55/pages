@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-19T15:01:06.482671+00:00",
+  "last_updated": "2026-12-20T15:16:47.009901+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -11,10 +11,10 @@
             {
               "team": "Buffalo Bills",
               "abbr": "BUF",
-              "wins": 11,
+              "wins": 12,
               "losses": 2,
               "ties": 0,
-              "win_pct": 0.84615386,
+              "win_pct": 0.85714287,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -227,9 +227,9 @@
               "team": "Philadelphia Eagles",
               "abbr": "PHI",
               "wins": 4,
-              "losses": 9,
+              "losses": 10,
               "ties": 0,
-              "win_pct": 0.30769232,
+              "win_pct": 0.2857143,
               "division_rank": 4,
               "is_eagles": true
             }
@@ -242,9 +242,9 @@
               "team": "Chicago Bears",
               "abbr": "CHI",
               "wins": 11,
-              "losses": 2,
+              "losses": 3,
               "ties": 0,
-              "win_pct": 0.84615386,
+              "win_pct": 0.78571427,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -341,10 +341,10 @@
             {
               "team": "Seattle Seahawks",
               "abbr": "SEA",
-              "wins": 8,
+              "wins": 9,
               "losses": 5,
               "ties": 0,
-              "win_pct": 0.61538464,
+              "win_pct": 0.64285713,
               "division_rank": 2,
               "is_eagles": false
             },
