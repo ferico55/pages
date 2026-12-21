@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-20T15:16:47.009901+00:00",
+  "last_updated": "2026-12-21T19:07:55.914300+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -31,10 +31,10 @@
             {
               "team": "New York Jets",
               "abbr": "NYJ",
-              "wins": 4,
+              "wins": 5,
               "losses": 9,
               "ties": 0,
-              "win_pct": 0.30769232,
+              "win_pct": 0.35714287,
               "division_rank": 3,
               "is_eagles": false
             },
@@ -42,9 +42,9 @@
               "team": "Miami Dolphins",
               "abbr": "MIA",
               "wins": 1,
-              "losses": 12,
+              "losses": 13,
               "ties": 0,
-              "win_pct": 0.07692308,
+              "win_pct": 0.071428575,
               "division_rank": 4,
               "is_eagles": false
             }
@@ -57,20 +57,10 @@
               "team": "Cincinnati Bengals",
               "abbr": "CIN",
               "wins": 9,
-              "losses": 4,
-              "ties": 0,
-              "win_pct": 0.6923077,
-              "division_rank": 1,
-              "is_eagles": false
-            },
-            {
-              "team": "Cleveland Browns",
-              "abbr": "CLE",
-              "wins": 8,
               "losses": 5,
               "ties": 0,
-              "win_pct": 0.61538464,
-              "division_rank": 2,
+              "win_pct": 0.64285713,
+              "division_rank": 1,
               "is_eagles": false
             },
             {
@@ -78,8 +68,18 @@
               "abbr": "PIT",
               "wins": 8,
               "losses": 5,
+              "ties": 1,
+              "win_pct": 0.60714287,
+              "division_rank": 2,
+              "is_eagles": false
+            },
+            {
+              "team": "Cleveland Browns",
+              "abbr": "CLE",
+              "wins": 8,
+              "losses": 6,
               "ties": 0,
-              "win_pct": 0.61538464,
+              "win_pct": 0.5714286,
               "division_rank": 3,
               "is_eagles": false
             },
@@ -88,8 +88,8 @@
               "abbr": "BAL",
               "wins": 4,
               "losses": 9,
-              "ties": 0,
-              "win_pct": 0.30769232,
+              "ties": 1,
+              "win_pct": 0.32142857,
               "division_rank": 4,
               "is_eagles": false
             }
@@ -101,10 +101,10 @@
             {
               "team": "Jacksonville Jaguars",
               "abbr": "JAX",
-              "wins": 9,
+              "wins": 10,
               "losses": 4,
               "ties": 0,
-              "win_pct": 0.6923077,
+              "win_pct": 0.71428573,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -112,9 +112,9 @@
               "team": "Houston Texans",
               "abbr": "HOU",
               "wins": 5,
-              "losses": 8,
+              "losses": 9,
               "ties": 0,
-              "win_pct": 0.3846154,
+              "win_pct": 0.35714287,
               "division_rank": 2,
               "is_eagles": false
             },
@@ -122,19 +122,19 @@
               "team": "Indianapolis Colts",
               "abbr": "IND",
               "wins": 4,
-              "losses": 9,
+              "losses": 10,
               "ties": 0,
-              "win_pct": 0.30769232,
+              "win_pct": 0.2857143,
               "division_rank": 3,
               "is_eagles": false
             },
             {
               "team": "Tennessee Titans",
               "abbr": "TEN",
-              "wins": 2,
+              "wins": 3,
               "losses": 11,
               "ties": 0,
-              "win_pct": 0.15384616,
+              "win_pct": 0.21428572,
               "division_rank": 4,
               "is_eagles": false
             }
@@ -146,10 +146,10 @@
             {
               "team": "Denver Broncos",
               "abbr": "DEN",
-              "wins": 10,
+              "wins": 11,
               "losses": 3,
               "ties": 0,
-              "win_pct": 0.7692308,
+              "win_pct": 0.78571427,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -167,9 +167,9 @@
               "team": "Las Vegas Raiders",
               "abbr": "LV",
               "wins": 5,
-              "losses": 8,
+              "losses": 9,
               "ties": 0,
-              "win_pct": 0.3846154,
+              "win_pct": 0.35714287,
               "division_rank": 3,
               "is_eagles": false
             },
@@ -196,10 +196,10 @@
             {
               "team": "New York Giants",
               "abbr": "NYG",
-              "wins": 7,
+              "wins": 8,
               "losses": 5,
               "ties": 1,
-              "win_pct": 0.5769231,
+              "win_pct": 0.60714287,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -207,9 +207,9 @@
               "team": "Washington Commanders",
               "abbr": "WSH",
               "wins": 6,
-              "losses": 6,
+              "losses": 7,
               "ties": 1,
-              "win_pct": 0.5,
+              "win_pct": 0.4642857,
               "division_rank": 2,
               "is_eagles": false
             },
@@ -217,9 +217,9 @@
               "team": "Dallas Cowboys",
               "abbr": "DAL",
               "wins": 5,
-              "losses": 8,
+              "losses": 9,
               "ties": 0,
-              "win_pct": 0.3846154,
+              "win_pct": 0.35714287,
               "division_rank": 3,
               "is_eagles": false
             },
@@ -251,10 +251,10 @@
             {
               "team": "Detroit Lions",
               "abbr": "DET",
-              "wins": 10,
+              "wins": 11,
               "losses": 3,
               "ties": 0,
-              "win_pct": 0.7692308,
+              "win_pct": 0.78571427,
               "division_rank": 2,
               "is_eagles": false
             },
@@ -262,19 +262,19 @@
               "team": "Minnesota Vikings",
               "abbr": "MIN",
               "wins": 10,
-              "losses": 3,
+              "losses": 4,
               "ties": 0,
-              "win_pct": 0.7692308,
+              "win_pct": 0.71428573,
               "division_rank": 3,
               "is_eagles": false
             },
             {
               "team": "Green Bay Packers",
               "abbr": "GB",
-              "wins": 7,
+              "wins": 8,
               "losses": 6,
               "ties": 0,
-              "win_pct": 0.53846157,
+              "win_pct": 0.5714286,
               "division_rank": 4,
               "is_eagles": false
             }
@@ -286,10 +286,10 @@
             {
               "team": "Carolina Panthers",
               "abbr": "CAR",
-              "wins": 7,
+              "wins": 8,
               "losses": 6,
               "ties": 0,
-              "win_pct": 0.53846157,
+              "win_pct": 0.5714286,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -297,29 +297,29 @@
               "team": "Tampa Bay Buccaneers",
               "abbr": "TB",
               "wins": 5,
-              "losses": 8,
+              "losses": 9,
               "ties": 0,
-              "win_pct": 0.3846154,
+              "win_pct": 0.35714287,
               "division_rank": 2,
               "is_eagles": false
             },
             {
               "team": "Atlanta Falcons",
               "abbr": "ATL",
-              "wins": 3,
+              "wins": 4,
               "losses": 10,
               "ties": 0,
-              "win_pct": 0.23076923,
+              "win_pct": 0.2857143,
               "division_rank": 3,
               "is_eagles": false
             },
             {
               "team": "New Orleans Saints",
               "abbr": "NO",
-              "wins": 3,
+              "wins": 4,
               "losses": 10,
               "ties": 0,
-              "win_pct": 0.23076923,
+              "win_pct": 0.2857143,
               "division_rank": 4,
               "is_eagles": false
             }
@@ -351,10 +351,10 @@
             {
               "team": "Los Angeles Rams",
               "abbr": "LAR",
-              "wins": 7,
+              "wins": 8,
               "losses": 6,
               "ties": 0,
-              "win_pct": 0.53846157,
+              "win_pct": 0.5714286,
               "division_rank": 3,
               "is_eagles": false
             },
@@ -362,9 +362,9 @@
               "team": "Arizona Cardinals",
               "abbr": "ARI",
               "wins": 4,
-              "losses": 9,
+              "losses": 10,
               "ties": 0,
-              "win_pct": 0.30769232,
+              "win_pct": 0.2857143,
               "division_rank": 4,
               "is_eagles": false
             }
