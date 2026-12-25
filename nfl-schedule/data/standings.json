@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-24T16:35:06.415625+00:00",
+  "last_updated": "2026-12-25T16:38:49.440540+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -111,10 +111,10 @@
             {
               "team": "Houston Texans",
               "abbr": "HOU",
-              "wins": 5,
+              "wins": 6,
               "losses": 9,
               "ties": 0,
-              "win_pct": 0.35714287,
+              "win_pct": 0.4,
               "division_rank": 2,
               "is_eagles": false
             },
@@ -227,9 +227,9 @@
               "team": "Philadelphia Eagles",
               "abbr": "PHI",
               "wins": 4,
-              "losses": 10,
+              "losses": 11,
               "ties": 0,
-              "win_pct": 0.2857143,
+              "win_pct": 0.26666668,
               "division_rank": 4,
               "is_eagles": true
             }

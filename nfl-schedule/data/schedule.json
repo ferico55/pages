@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-24T16:35:06.283600+00:00",
+  "last_updated": "2026-12-25T16:38:49.237378+00:00",
   "games": [
     {
       "id": "401873271",
@@ -101,7 +101,7 @@
       "away_score": 27,
       "venue": "Reliant Stadium",
       "is_favorite": false,
-      "home_record": "5-9",
+      "home_record": "6-9",
       "away_record": "2-12"
     },
     {
@@ -272,7 +272,7 @@
       "venue": "M&T Bank Stadium",
       "is_favorite": true,
       "home_record": "4-9-1",
-      "away_record": "4-10"
+      "away_record": "4-11"
     },
     {
       "id": "401873279",
@@ -305,7 +305,7 @@
       "away_score": 22,
       "venue": "Reliant Stadium",
       "is_favorite": false,
-      "home_record": "5-9",
+      "home_record": "6-9",
       "away_record": "5-9"
     },
     {
@@ -510,7 +510,7 @@
       "venue": "Gillette Stadium",
       "is_favorite": true,
       "home_record": "8-6",
-      "away_record": "4-10"
+      "away_record": "4-11"
     },
     {
       "id": "401873296",
@@ -680,7 +680,7 @@
       "venue": "Bank of America Stadium",
       "is_favorite": false,
       "home_record": "8-6",
-      "away_record": "5-9"
+      "away_record": "6-9"
     },
     {
       "id": "401873303",
@@ -781,7 +781,7 @@
       "away_score": 30,
       "venue": "Lincoln Financial Field",
       "is_favorite": true,
-      "home_record": "4-10",
+      "home_record": "4-11",
       "away_record": "9-5"
     },
     {
@@ -4644,23 +4644,6 @@
       "away_record": "7-6"
     },
     {
-      "id": "401873140",
-      "week": 16,
-      "season_type": "regular",
-      "date_utc": "2026-12-25T01:15Z",
-      "status": "scheduled",
-      "home_team": "Philadelphia Eagles",
-      "home_abbr": "PHI",
-      "away_team": "Houston Texans",
-      "away_abbr": "HOU",
-      "home_score": null,
-      "away_score": null,
-      "venue": "Lincoln Financial Field",
-      "is_favorite": true,
-      "home_record": "4-10",
-      "away_record": "5-9"
-    },
-    {
       "id": "401873141",
       "week": 16,
       "season_type": "regular",
@@ -4710,6 +4693,23 @@
       "is_favorite": false,
       "home_record": "9-5",
       "away_record": "8-6"
+    },
+    {
+      "id": "401873140",
+      "week": 16,
+      "season_type": "regular",
+      "date_utc": "2026-12-25T01:15Z",
+      "status": "final",
+      "home_team": "Philadelphia Eagles",
+      "home_abbr": "PHI",
+      "away_team": "Houston Texans",
+      "away_abbr": "HOU",
+      "home_score": 13,
+      "away_score": 17,
+      "venue": "Lincoln Financial Field",
+      "is_favorite": true,
+      "home_record": "4-10",
+      "away_record": "5-9"
     },
     {
       "id": "401873145",
@@ -5151,7 +5151,7 @@
       "venue": "Levi's Stadium",
       "is_favorite": true,
       "home_record": "13-1",
-      "away_record": "4-10"
+      "away_record": "4-11"
     },
     {
       "id": "401873157",
@@ -5185,7 +5185,7 @@
       "venue": "Lambeau Field",
       "is_favorite": false,
       "home_record": "8-6",
-      "away_record": "5-9"
+      "away_record": "6-9"
     },
     {
       "id": "401873181",
@@ -5372,7 +5372,7 @@
       "venue": "MetLife Stadium",
       "is_favorite": true,
       "home_record": "8-5-1",
-      "away_record": "4-10"
+      "away_record": "4-11"
     },
     {
       "id": "401873184",
@@ -5456,7 +5456,7 @@
       "away_score": null,
       "venue": "Reliant Stadium",
       "is_favorite": false,
-      "home_record": "5-9",
+      "home_record": "6-9",
       "away_record": "3-11"
     },
     {
