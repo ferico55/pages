@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-25T16:38:49.440540+00:00",
+  "last_updated": "2026-12-26T15:44:00.410388+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -11,10 +11,10 @@
             {
               "team": "Buffalo Bills",
               "abbr": "BUF",
-              "wins": 12,
+              "wins": 13,
               "losses": 2,
               "ties": 0,
-              "win_pct": 0.85714287,
+              "win_pct": 0.8666667,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -147,9 +147,9 @@
               "team": "Denver Broncos",
               "abbr": "DEN",
               "wins": 11,
-              "losses": 3,
+              "losses": 4,
               "ties": 0,
-              "win_pct": 0.78571427,
+              "win_pct": 0.73333335,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -241,10 +241,10 @@
             {
               "team": "Chicago Bears",
               "abbr": "CHI",
-              "wins": 11,
+              "wins": 12,
               "losses": 3,
               "ties": 0,
-              "win_pct": 0.78571427,
+              "win_pct": 0.8,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -272,9 +272,9 @@
               "team": "Green Bay Packers",
               "abbr": "GB",
               "wins": 8,
-              "losses": 6,
+              "losses": 7,
               "ties": 0,
-              "win_pct": 0.5714286,
+              "win_pct": 0.53333336,
               "division_rank": 4,
               "is_eagles": false
             }
@@ -341,10 +341,10 @@
             {
               "team": "Seattle Seahawks",
               "abbr": "SEA",
-              "wins": 9,
+              "wins": 10,
               "losses": 5,
               "ties": 0,
-              "win_pct": 0.64285713,
+              "win_pct": 0.6666667,
               "division_rank": 2,
               "is_eagles": false
             },
@@ -352,9 +352,9 @@
               "team": "Los Angeles Rams",
               "abbr": "LAR",
               "wins": 8,
-              "losses": 6,
+              "losses": 7,
               "ties": 0,
-              "win_pct": 0.5714286,
+              "win_pct": 0.53333336,
               "division_rank": 3,
               "is_eagles": false
             },
