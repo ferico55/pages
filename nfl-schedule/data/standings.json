@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-26T15:44:00.410388+00:00",
+  "last_updated": "2026-12-27T16:18:14.421866+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -56,10 +56,10 @@
             {
               "team": "Cincinnati Bengals",
               "abbr": "CIN",
-              "wins": 9,
+              "wins": 10,
               "losses": 5,
               "ties": 0,
-              "win_pct": 0.64285713,
+              "win_pct": 0.6666667,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -122,9 +122,9 @@
               "team": "Indianapolis Colts",
               "abbr": "IND",
               "wins": 4,
-              "losses": 10,
+              "losses": 11,
               "ties": 0,
-              "win_pct": 0.2857143,
+              "win_pct": 0.26666668,
               "division_rank": 3,
               "is_eagles": false
             },
@@ -206,10 +206,10 @@
             {
               "team": "Washington Commanders",
               "abbr": "WSH",
-              "wins": 6,
+              "wins": 7,
               "losses": 7,
               "ties": 1,
-              "win_pct": 0.4642857,
+              "win_pct": 0.5,
               "division_rank": 2,
               "is_eagles": false
             },
@@ -262,9 +262,9 @@
               "team": "Minnesota Vikings",
               "abbr": "MIN",
               "wins": 10,
-              "losses": 4,
+              "losses": 5,
               "ties": 0,
-              "win_pct": 0.71428573,
+              "win_pct": 0.6666667,
               "division_rank": 3,
               "is_eagles": false
             },
