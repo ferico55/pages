@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-28T20:06:58.806963+00:00",
+  "last_updated": "2026-12-29T17:20:57.557976+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -197,9 +197,9 @@
               "team": "New York Giants",
               "abbr": "NYG",
               "wins": 8,
-              "losses": 5,
+              "losses": 6,
               "ties": 1,
-              "win_pct": 0.60714287,
+              "win_pct": 0.56666666,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -251,10 +251,10 @@
             {
               "team": "Detroit Lions",
               "abbr": "DET",
-              "wins": 11,
+              "wins": 12,
               "losses": 3,
               "ties": 0,
-              "win_pct": 0.78571427,
+              "win_pct": 0.8,
               "division_rank": 2,
               "is_eagles": false
             },
