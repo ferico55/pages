@@ -405,18 +405,44 @@ body[data-view="detail"] #view-detail { display: block; }
 }
 .btn-add-activity:hover { border-color: var(--accent); color: var(--accent); }
 
-.activity-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.activity-list { list-style: none; display: flex; flex-direction: column; gap: 6px; min-height: 28px; }
 
 /* ── ACTIVITY CARD ──────────────────────────────── */
 .activity-card {
+  position: relative;
   background: var(--bg);
   border: 1px solid var(--border);
   border-left: 2px solid var(--border);
   border-radius: 6px;
-  padding: 8px 10px;
-  transition: border-left-color 0.15s;
+  padding: 8px 10px 8px 28px;
+  transition: border-left-color 0.15s, opacity 0.15s;
 }
 .activity-card:hover { border-left-color: var(--accent2); }
+.activity-card.dnd-source { opacity: 0.35; }
+.activity-card { touch-action: pan-y; }
+.activity-card, .activity-name-link { -webkit-user-drag: none; }
+
+.drag-handle {
+  position: absolute;
+  left: 2px;
+  top: 6px;
+  width: 24px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1;
+  letter-spacing: -1px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  border-radius: 4px;
+}
+.drag-handle:hover, .drag-handle:focus-visible { color: var(--text); }
+.drag-handle:active { cursor: grabbing; }
 
 .activity-name-link {
   display: block;
@@ -763,6 +789,23 @@ body[data-view="detail"] #view-detail { display: block; }
   background: color-mix(in srgb, var(--accent2) 8%, transparent);
   list-style: none;
   flex-shrink: 0;
+  pointer-events: none;
+}
+.slot.drop-target,
+.backlog-section.drop-target {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent);
+  background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+}
+.backlog-section.drop-target { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+body.dnd-dragging {
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grabbing;
+}
+body.dnd-dragging .activity-card { cursor: grabbing; }
+.activity-card-clone {
+  pointer-events: none;
 }
 
 /* ── AUTH REQUIRED ──────────────────────────────── */
@@ -1158,7 +1201,8 @@ function mergeTripLists() {
       state.currentTrip = updated
       if (document.getElementById('modal-share').classList.contains('open')) renderShareModal()
       if (changed && document.body.dataset.view === 'detail' &&
-          !DETAIL_EDIT_FIELD_IDS.includes(document.activeElement?.id)) {
+          !DETAIL_EDIT_FIELD_IDS.includes(document.activeElement?.id) &&
+          !dnd.active && !dnd.pending) {
         renderTripDetail()
       }
     } else if (document.body.dataset.view === 'detail') {
@@ -1432,7 +1476,7 @@ function reorderBacklogToOrder(newIdOrder) {
 }
 
 // ── MOVE ACTIVITY (between days/slots, or to/from backlog) ───────────────────
-function moveActivity(oldLoc, newLoc, patch) {
+function moveActivity(oldLoc, newLoc, patch, insertIndex = null) {
   if (!requireEditAccess(state.currentTrip)) return false
   const plans   = clonePlans()
   const backlog = cloneBacklog()
@@ -1445,8 +1489,12 @@ function moveActivity(oldLoc, newLoc, patch) {
 
   const moved = { ...activity, ...patch }
   const toArr = arrFor(newLoc)
-  moved.order = toArr.length
-  toArr.push(moved)
+  let idx = insertIndex == null ? toArr.length : insertIndex
+  if (fromArr === toArr && i < idx) idx -= 1
+  idx = Math.max(0, Math.min(idx, toArr.length))
+  toArr.splice(idx, 0, moved)
+  fromArr.forEach((a, n) => { a.order = n })
+  toArr.forEach((a, n) => { a.order = n })
 
   const id = state.currentTrip.id
   state.currentTrip = { ...state.currentTrip, dayPlans: plans, backlog }
@@ -1562,7 +1610,7 @@ function renderSlot(dayIndex, slot, activities) {
         <span class="slot-label slot-${slot.key}">${slot.label}</span>
         <button class="btn-add-activity" data-day="${dayIndex}" data-slot="${slot.key}">+ Add</button>
       </div>
-      <ul class="activity-list">
+      <ul class="activity-list" data-day="${dayIndex}" data-slot="${slot.key}">
         ${sorted.map((act, i) => renderActivityCard(act, dayIndex, slot.key, i, sorted.length)).join('')}
       </ul>
     </div>`
@@ -1574,7 +1622,8 @@ function renderActivityCard(act, dayIndex, slotKey, idx, total) {
   const tags   = (act.tags || []).map(t => tagPillHTML(t)).join('')
   return `
     <li class="activity-card" data-id="${esc(act.id)}" data-day="${dayIndex}" data-slot="${slotKey}">
-      <a class="activity-name-link${isAuto ? ' auto-link' : ''}" href="${href}" target="_blank" rel="noopener">${esc(act.name)}</a>
+      <button type="button" class="drag-handle" title="Drag to rearrange" aria-label="Drag to rearrange">⋮⋮</button>
+      <a class="activity-name-link${isAuto ? ' auto-link' : ''}" href="${href}" target="_blank" rel="noopener" draggable="false">${esc(act.name)}</a>
       ${tags ? `<div class="activity-tags">${tags}</div>` : ''}
       <div class="activity-actions">
         <button class="btn-icon" data-act="up"   data-id="${esc(act.id)}" data-day="${dayIndex}" data-slot="${slotKey}" ${idx === 0 ? 'disabled' : ''}>↑</button>
@@ -1593,7 +1642,7 @@ function renderBacklogSection(backlog) {
         <span class="backlog-heading-label">Backlog / Ideas</span>
         <button class="btn-add-activity" id="btn-add-backlog">+ Add</button>
       </div>
-      <ul class="activity-list">
+      <ul class="activity-list" data-backlog="true">
         ${sorted.map((act, i) => renderBacklogCard(act, i, sorted.length)).join('')}
       </ul>
     </div>`
@@ -1605,7 +1654,8 @@ function renderBacklogCard(act, idx, total) {
   const tags   = (act.tags || []).map(t => tagPillHTML(t)).join('')
   return `
     <li class="activity-card" data-id="${esc(act.id)}" data-backlog="true">
-      <a class="activity-name-link${isAuto ? ' auto-link' : ''}" href="${href}" target="_blank" rel="noopener">${esc(act.name)}</a>
+      <button type="button" class="drag-handle" title="Drag to rearrange" aria-label="Drag to rearrange">⋮⋮</button>
+      <a class="activity-name-link${isAuto ? ' auto-link' : ''}" href="${href}" target="_blank" rel="noopener" draggable="false">${esc(act.name)}</a>
       ${tags ? `<div class="activity-tags">${tags}</div>` : ''}
       <div class="activity-actions">
         <button class="btn-icon" data-act="bl-up"   data-id="${esc(act.id)}" ${idx === 0 ? 'disabled' : ''}>↑</button>
@@ -1832,6 +1882,12 @@ document.getElementById('view-list').addEventListener('click', e => {
 
 // ── EVENT: DETAIL VIEW ────────────────────────────────────────────────────
 document.getElementById('view-detail').addEventListener('click', e => {
+  if (dnd.suppressClick) {
+    e.preventDefault()
+    e.stopPropagation()
+    dnd.suppressClick = false
+    return
+  }
   if (e.target.closest('#btn-back'))         { closeTripHash(); showView('list'); return }
   if (e.target.closest('#btn-delete-trip'))  { deleteTrip(state.currentTrip.id); return }
   if (e.target.closest('#btn-share-trip'))   { openShareModal(); return }
@@ -2061,41 +2117,103 @@ document.querySelectorAll('.modal').forEach(modal => {
 })
 
 // ── DRAG AND DROP ─────────────────────────────────────────────────────────
+// Pointer-event drag so the same path works for mouse and touch. Touch
+// starts from the drag handle immediately, or from the card body after a
+// long-press, so a normal swipe still scrolls the page.
 const dnd = {
-  active: false, timer: null, card: null, clone: null,
-  phantom: null, list: null, context: null, offsetY: 0, lastY: 0,
+  active: false, pending: false, timer: null, card: null, clone: null,
+  phantom: null, sourceList: null, targetList: null, context: null,
+  offsetX: 0, offsetY: 0, startX: 0, startY: 0, lastX: 0, lastY: 0,
+  pointerId: null, fromHandle: false, suppressClick: false, suppressTimer: null, scrollRaf: null,
 }
 
-function dndPointerStart(e) {
+function locFromCard(card) {
+  return {
+    isBacklog: !!card.dataset.backlog,
+    dayIndex:  card.dataset.day !== undefined ? Number(card.dataset.day) : null,
+    slot:      card.dataset.slot || null,
+    activityId: card.dataset.id,
+  }
+}
+
+function locFromList(list) {
+  if (!list) return null
+  if (list.dataset.backlog) return { isBacklog: true, dayIndex: null, slot: null }
+  if (list.dataset.day === undefined || !list.dataset.slot) return null
+  return { isBacklog: false, dayIndex: Number(list.dataset.day), slot: list.dataset.slot }
+}
+
+function sameLoc(a, b) {
+  if (!a || !b) return false
+  if (a.isBacklog || b.isBacklog) return !!a.isBacklog && !!b.isBacklog
+  return a.dayIndex === b.dayIndex && a.slot === b.slot
+}
+
+function dropHost(list) {
+  return list?.closest('.slot, .backlog-section') || null
+}
+
+function clearDropHighlight() {
+  document.querySelectorAll('.drop-target').forEach(el => el.classList.remove('drop-target'))
+}
+
+function dndResetPending() {
+  clearTimeout(dnd.timer)
+  dnd.timer = null
+  dnd.pending = false
+  dnd.card = null
+  dnd.pointerId = null
+  dnd.fromHandle = false
+}
+
+function dndPointerDown(e) {
+  if (dnd.active) return
+  if (e.pointerType === 'mouse' && e.button !== 0) return
+  if (!state.currentTrip || !canAccess(state.currentTrip)) return
+
+  const handle = e.target.closest('.drag-handle')
   const card = e.target.closest('.activity-card')
   if (!card) return
-  if (e.target.closest('a, button')) return
-  const y = e.touches ? e.touches[0].clientY : e.clientY
+  if (!handle && e.target.closest('a, button, input, select, textarea')) return
+
   dnd.card = card
-  dnd.lastY = y
+  dnd.pointerId = e.pointerId
+  dnd.startX = dnd.lastX = e.clientX
+  dnd.startY = dnd.lastY = e.clientY
+  dnd.fromHandle = !!handle
+  dnd.pending = true
   clearTimeout(dnd.timer)
-  dnd.timer = setTimeout(() => dndActivate(y), 500)
+
+  const isTouch = e.pointerType === 'touch' || e.pointerType === 'pen'
+  if (handle) {
+    if (e.cancelable) e.preventDefault()
+    dndActivate(e.clientX, e.clientY)
+  } else if (isTouch) {
+    dnd.timer = setTimeout(() => dndActivate(dnd.lastX, dnd.lastY), 450)
+  }
 }
 
-function dndActivate(startY) {
-  if (!dnd.card) return
+function dndActivate(x, y) {
+  if (!dnd.card || dnd.active) return
+  dnd.pending = false
   dnd.active = true
-  dnd.list = dnd.card.closest('ul')
-  dnd.context = {
-    isBacklog: !!dnd.card.dataset.backlog,
-    dayIndex:  dnd.card.dataset.day !== undefined ? Number(dnd.card.dataset.day) : null,
-    slot:      dnd.card.dataset.slot || null,
-  }
+  dnd.sourceList = dnd.card.closest('.activity-list')
+  dnd.targetList = dnd.sourceList
+  dnd.context = locFromCard(dnd.card)
+
   const rect = dnd.card.getBoundingClientRect()
-  dnd.offsetY = startY - rect.top
+  dnd.offsetX = x - rect.left
+  dnd.offsetY = y - rect.top
 
   dnd.phantom = document.createElement('li')
   dnd.phantom.className = 'activity-phantom'
   dnd.phantom.style.height = rect.height + 'px'
-  dnd.list.insertBefore(dnd.phantom, dnd.card)
-  dnd.card.style.visibility = 'hidden'
+  dnd.sourceList.insertBefore(dnd.phantom, dnd.card)
+  dnd.card.classList.add('dnd-source')
 
   dnd.clone = dnd.card.cloneNode(true)
+  dnd.clone.classList.add('activity-card-clone')
+  dnd.clone.classList.remove('dnd-source')
   Object.assign(dnd.clone.style, {
     position: 'fixed', left: rect.left + 'px', width: rect.width + 'px',
     top: rect.top + 'px', zIndex: '999', pointerEvents: 'none',
@@ -2104,55 +2222,180 @@ function dndActivate(startY) {
     borderColor: 'var(--accent2)',
   })
   document.body.appendChild(dnd.clone)
+  document.body.classList.add('dnd-dragging')
+  dropHost(dnd.sourceList)?.classList.add('drop-target')
+  try { dnd.card.setPointerCapture?.(dnd.pointerId) } catch {}
   navigator.vibrate?.(40)
+  dndPlaceClone(x, y)
 }
 
-function dndPointerMove(e) {
-  const y = e.touches ? e.touches[0].clientY : e.clientY
-  if (!dnd.active) {
-    if (Math.abs(y - dnd.lastY) > 8) clearTimeout(dnd.timer)
-    return
-  }
-  if (e.cancelable) e.preventDefault()
+function dndPlaceClone(x, y) {
+  if (!dnd.clone) return
+  dnd.clone.style.left = (x - dnd.offsetX) + 'px'
   dnd.clone.style.top = (y - dnd.offsetY) + 'px'
+}
 
-  const cards = [...dnd.list.querySelectorAll('.activity-card')]
+function findDropList(x, y) {
+  const stack = document.elementsFromPoint(x, y)
+  for (const el of stack) {
+    if (el === dnd.clone || dnd.clone?.contains(el)) continue
+    const list = el.closest?.('.activity-list')
+    if (list && document.getElementById('days-container')?.contains(list)) return list
+    const host = el.closest?.('.slot, .backlog-section')
+    const hostList = host?.querySelector('.activity-list')
+    if (hostList) return hostList
+  }
+  return dnd.targetList
+}
+
+function placePhantom(list, y) {
+  const cards = [...list.querySelectorAll('.activity-card')].filter(c => c !== dnd.card)
   let before = null
   for (const c of cards) {
     const r = c.getBoundingClientRect()
     if (y < r.top + r.height / 2) { before = c; break }
   }
-  before ? dnd.list.insertBefore(dnd.phantom, before) : dnd.list.appendChild(dnd.phantom)
+  if (before) list.insertBefore(dnd.phantom, before)
+  else list.appendChild(dnd.phantom)
 }
 
-function dndPointerEnd() {
-  clearTimeout(dnd.timer)
-  if (!dnd.active) { dnd.card = null; return }
-  dnd.active = false
-
-  const newOrder = []
-  for (const child of dnd.list.children) {
-    if (child === dnd.phantom) newOrder.push(dnd.card.dataset.id)
-    else if (child.dataset.id && child !== dnd.card) newOrder.push(child.dataset.id)
+function dndAutoScroll(y) {
+  const edge = 56
+  const step = y < edge ? -14 : y > window.innerHeight - edge ? 14 : 0
+  if (!step) {
+    if (dnd.scrollRaf) { cancelAnimationFrame(dnd.scrollRaf); dnd.scrollRaf = null }
+    return
   }
-  if (!newOrder.includes(dnd.card.dataset.id)) newOrder.push(dnd.card.dataset.id)
-
-  dnd.clone.remove()
-  dnd.phantom.remove()
-  dnd.card.style.visibility = ''
-  const ctx = { ...dnd.context }
-  dnd.card = dnd.clone = dnd.phantom = dnd.context = null
-
-  if (ctx.isBacklog) reorderBacklogToOrder(newOrder)
-  else reorderActivityToOrder(ctx.dayIndex, ctx.slot, newOrder)
+  if (dnd.scrollRaf) return
+  const tick = () => {
+    if (!dnd.active) { dnd.scrollRaf = null; return }
+    window.scrollBy(0, step)
+    dndUpdateTarget(dnd.lastX, dnd.lastY)
+    dnd.scrollRaf = requestAnimationFrame(tick)
+  }
+  dnd.scrollRaf = requestAnimationFrame(tick)
 }
 
-document.getElementById('view-detail').addEventListener('touchstart', dndPointerStart, { passive: true })
-document.getElementById('view-detail').addEventListener('mousedown',  dndPointerStart)
-document.addEventListener('touchmove', e => { if (dnd.active || dnd.timer) dndPointerMove(e) }, { passive: false })
-document.addEventListener('mousemove', e => { if (dnd.active || dnd.timer) dndPointerMove(e) })
-document.addEventListener('touchend',  dndPointerEnd)
-document.addEventListener('mouseup',   dndPointerEnd)
+function dndUpdateTarget(x, y) {
+  const list = findDropList(x, y)
+  if (!list) return
+  if (dnd.targetList !== list) {
+    clearDropHighlight()
+    dropHost(list)?.classList.add('drop-target')
+    dnd.targetList = list
+  }
+  placePhantom(list, y)
+}
+
+function dndPointerMove(e) {
+  if (dnd.pointerId != null && e.pointerId !== dnd.pointerId) return
+  dnd.lastX = e.clientX
+  dnd.lastY = e.clientY
+
+  if (!dnd.active) {
+    if (!dnd.pending) return
+    const dist = Math.hypot(e.clientX - dnd.startX, e.clientY - dnd.startY)
+    const isTouch = e.pointerType === 'touch' || e.pointerType === 'pen'
+    if (isTouch && !dnd.fromHandle) {
+      if (dist > 8) dndResetPending()
+      return
+    }
+    if (dist > 5) dndActivate(e.clientX, e.clientY)
+    return
+  }
+
+  if (e.cancelable) e.preventDefault()
+  dndPlaceClone(e.clientX, e.clientY)
+  dndUpdateTarget(e.clientX, e.clientY)
+  dndAutoScroll(e.clientY)
+}
+
+function phantomInsertIndex(list) {
+  let idx = 0
+  for (const child of list.children) {
+    if (child === dnd.phantom) return idx
+    if (child.classList.contains('activity-card') && child !== dnd.card) idx++
+  }
+  return idx
+}
+
+function currentIds(list) {
+  return [...list.querySelectorAll('.activity-card')]
+    .filter(c => c !== dnd.card)
+    .map(c => c.dataset.id)
+}
+
+function dndCleanupDom() {
+  if (dnd.scrollRaf) { cancelAnimationFrame(dnd.scrollRaf); dnd.scrollRaf = null }
+  dnd.clone?.remove()
+  dnd.phantom?.remove()
+  dnd.card?.classList.remove('dnd-source')
+  document.body.classList.remove('dnd-dragging')
+  clearDropHighlight()
+}
+
+function dndPointerUp(e) {
+  if (dnd.pointerId != null && e && e.pointerId !== dnd.pointerId) return
+  clearTimeout(dnd.timer)
+  dnd.timer = null
+
+  if (!dnd.active) {
+    dndResetPending()
+    return
+  }
+
+  const sourceList = dnd.sourceList
+  const targetList = dnd.targetList || sourceList
+  const fromLoc = { ...dnd.context }
+  const toLoc = locFromList(targetList)
+  const insertIndex = phantomInsertIndex(targetList)
+  const movedId = dnd.card.dataset.id
+  const sourceIds = currentIds(sourceList)
+  const sourceIndex = [...sourceList.querySelectorAll('.activity-card')]
+    .filter(c => c !== dnd.phantom)
+    .findIndex(c => c.dataset.id === movedId)
+
+  dnd.active = false
+  dnd.pending = false
+  dnd.suppressClick = true
+  clearTimeout(dnd.suppressTimer)
+  dnd.suppressTimer = setTimeout(() => { dnd.suppressClick = false }, 350)
+  dndCleanupDom()
+  dnd.card = dnd.clone = dnd.phantom = dnd.sourceList = dnd.targetList = dnd.context = null
+  dnd.pointerId = null
+  dnd.fromHandle = false
+
+  if (!toLoc) return
+
+  if (sameLoc(fromLoc, toLoc)) {
+    const newOrder = [...sourceIds]
+    newOrder.splice(insertIndex, 0, movedId)
+    const unchanged = newOrder.length === sourceIds.length + 1 &&
+      newOrder.every((id, i) => id === (i < sourceIndex ? sourceIds[i] : i === sourceIndex ? movedId : sourceIds[i - 1]))
+    if (unchanged) return
+    if (fromLoc.isBacklog) reorderBacklogToOrder(newOrder)
+    else reorderActivityToOrder(fromLoc.dayIndex, fromLoc.slot, newOrder)
+    return
+  }
+
+  moveActivity(
+    { ...fromLoc, activityId: movedId },
+    toLoc,
+    {},
+    insertIndex
+  )
+}
+
+document.getElementById('view-detail').addEventListener('pointerdown', dndPointerDown)
+document.addEventListener('pointermove', dndPointerMove, { passive: false })
+document.addEventListener('pointerup', dndPointerUp)
+document.addEventListener('pointercancel', dndPointerUp)
+document.getElementById('view-detail').addEventListener('click', e => {
+  if (!dnd.suppressClick) return
+  e.preventDefault()
+  e.stopPropagation()
+  dnd.suppressClick = false
+}, true)
 
 // ── INIT ───────────────────────────────────────────────────────────────────
 pendingDeepLink = location.hash || null
