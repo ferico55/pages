@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-31T17:17:24.562810+00:00",
+  "last_updated": "2027-01-01T17:32:09.188685+00:00",
   "conferences": [
     {
       "name": "American Football Conference",
@@ -56,10 +56,10 @@
             {
               "team": "Cincinnati Bengals",
               "abbr": "CIN",
-              "wins": 10,
+              "wins": 11,
               "losses": 5,
               "ties": 0,
-              "win_pct": 0.6666667,
+              "win_pct": 0.6875,
               "division_rank": 1,
               "is_eagles": false
             },
@@ -87,9 +87,9 @@
               "team": "Baltimore Ravens",
               "abbr": "BAL",
               "wins": 5,
-              "losses": 9,
+              "losses": 10,
               "ties": 1,
-              "win_pct": 0.36666667,
+              "win_pct": 0.34375,
               "division_rank": 4,
               "is_eagles": false
             }

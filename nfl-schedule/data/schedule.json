@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "last_updated": "2026-12-31T17:17:24.477065+00:00",
+  "last_updated": "2027-01-01T17:32:09.076250+00:00",
   "games": [
     {
       "id": "401873271",
@@ -33,7 +33,7 @@
       "away_score": 14,
       "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "10-5",
+      "home_record": "11-5",
       "away_record": "12-3"
     },
     {
@@ -271,7 +271,7 @@
       "away_score": 7,
       "venue": "M&T Bank Stadium",
       "is_favorite": true,
-      "home_record": "5-9-1",
+      "home_record": "5-10-1",
       "away_record": "4-11"
     },
     {
@@ -442,7 +442,7 @@
       "venue": "U.S. Bank Stadium",
       "is_favorite": false,
       "home_record": "10-5",
-      "away_record": "5-9-1"
+      "away_record": "5-10-1"
     },
     {
       "id": "401873290",
@@ -492,7 +492,7 @@
       "away_score": 9,
       "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "10-5",
+      "home_record": "11-5",
       "away_record": "12-3"
     },
     {
@@ -645,7 +645,7 @@
       "away_score": 3,
       "venue": "M&T Bank Stadium",
       "is_favorite": false,
-      "home_record": "5-9-1",
+      "home_record": "5-10-1",
       "away_record": "7-7-1"
     },
     {
@@ -782,7 +782,7 @@
       "venue": "Lincoln Financial Field",
       "is_favorite": true,
       "home_record": "4-11",
-      "away_record": "10-5"
+      "away_record": "11-5"
     },
     {
       "id": "401873614",
@@ -4920,13 +4920,13 @@
       "week": 17,
       "season_type": "regular",
       "date_utc": "2027-01-01T01:15Z",
-      "status": "scheduled",
+      "status": "final",
       "home_team": "Cincinnati Bengals",
       "home_abbr": "CIN",
       "away_team": "Baltimore Ravens",
       "away_abbr": "BAL",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 37,
+      "away_score": 30,
       "venue": "Paycor Stadium",
       "is_favorite": false,
       "home_record": "10-5",
@@ -5218,7 +5218,7 @@
       "away_score": null,
       "venue": "Paycor Stadium",
       "is_favorite": false,
-      "home_record": "10-5",
+      "home_record": "11-5",
       "away_record": "8-7"
     },
     {
@@ -5439,7 +5439,7 @@
       "away_score": null,
       "venue": "M&T Bank Stadium",
       "is_favorite": false,
-      "home_record": "5-9-1",
+      "home_record": "5-10-1",
       "away_record": "8-6-1"
     },
     {
